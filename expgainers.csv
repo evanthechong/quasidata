@@ -1,0 +1,8 @@
+Id,,Categories,TechLevel,Price,Weight,InventoryWidthSize,ItemClass,MaxStack,ExpAmount,ExpPerkCount,AllowedPerkIds,,,,,,,,,,,,,,,,,,,
+gunbang_magazine,,Common Military,1,,,1,Data,10,300,3,cold_weapon_wielding pyromaniac piersing_burst precise_shot tactical_reloading perfect_opener weak_point,,,,,,,,,,,,,,,,,,,
+management_unit,,Managment,1,,,1,Data,10,300,3,reaction_training hitech_spec reinforced_battery cheap_shot,,,,,,,,,,,,,,,,,,,
+darknet_unit,,Prison,1,,,1,Data,10,300,3,covermaster cautious marauder handmade_shotgun_ammo enhanced_heavy_ammo war_crime,,,,,,,,,,,,,,,,,,,
+military_unit,,Military,1,,,1,Data,10,300,3,military_training cqc_specialist battle_concentration last_bullet heavy_weaponary stationary_defense grenadier,,,,,,,,,,,,,,,,,,,
+memory_software,,Common Managment Science,1,,,1,Data,10,300,3,surgeon emergency_revival first_aid duty_shift arsonist proper_nutrition,,,,,,,,,,,,,,,,,,,
+entertainment_software,,Common Managment,1,,,1,Data,10,300,3,blind_fury cannibalism carnage taste_of_blood possession ritualism masochism insanity axe_rage,,,,,,,,,,,,,,,,,,,
+*pills_steroids,,Common Medical Military Security,1,75,0.37,1,Pills,5,300,3,bodybuilding hardening insensitivity athletics addict immune_response elemental_resist,,,,,,,,,,,,,,,,,,,

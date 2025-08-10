@@ -1,0 +1,5 @@
+Id,,Categories,TechLevel,Price,Weight,InventoryWidthSize,ItemClass,ShowConfirmBox,MaxStack,MaxUsage,UsageCost,UseEffect,Duration,,,,,,,,,,,,,,,,,
+automap,,Science Military Managment AnCom SBN Tianming UnchainedBelt,1,100,0.25,1,MilitaryBarter,FALSE,1,30,10,DestroyJammer 1,,,,,,,,,,,,,,,,,,
+demonic_aye,,Venus Moon Mercury Ron Scrivnus Cattaram SheduThousand,1,150,0.2,1,QuasiArtefact,FALSE,1,10,10,RevealMap 1,,,,,,,,,,,,,,,,,,
+quasi_sensor_device,,Science Military AnCom ChurchRevelation,1,130,0,0,ScienceBarter,FALSE,1,30,10,RevealQuasiCreatures 1,5,,,,,,,,,,,,,,,,,
+anulator,,Venus Moon Mercury Ron Cattaram Scrivnus Science SheduThousand,1,200,0.5,1,QuasiArtefact,TRUE,1,5,5,BreakPact 1,,,,,,,,,,,,,,,,,,

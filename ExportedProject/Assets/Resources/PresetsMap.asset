@@ -1,0 +1,945 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d99078210ccc24f15bfc52e75c6fed58, type: 3}
+  m_Name: PresetsMap
+  m_EditorClassIdentifier:
+  AllPresets:
+  - Folder: FarmOrbital
+    ShuttlesArrival: 0b010000
+    Shuttles: 0c010000d2020000d6060000
+    Elevators: 550000007e010000d7060000
+    Ladders:
+    Common: 1c0000001d0000001e0000001f000000200000002100000022000000230000002400000025000000260000002700000028000000290000006e0000006f0000004b0100004c0100007f0100008001000081010000d5060000d8060000e6070000
+    Corridors: 5300000054000000d3020000d4020000d5020000d6020000
+    CEORooms: b3060000
+    Defense: 12010000
+    Objectives:
+    - BinaryIds: fe000000
+      ObjectiveId: relicvarium
+    - BinaryIds: 0d010000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 0e010000
+      ObjectiveId: serverStation
+    - BinaryIds: 43010000
+      ObjectiveId: cargoBlock
+    - BinaryIds: e4020000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 8c030000
+      ObjectiveId: EscortBunker
+  - Folder: VenusSurface
+    ShuttlesArrival: 41000000
+    Shuttles: 3a0000007f02000080020000
+    Elevators: 40000000eb0000004d010000
+    Ladders:
+    Common: 2c0000002d0000002e000000300000003700000038000000390000003d0000003e0000003f0000006d00000050010000510100005201000082010000
+    Corridors: 3b0000003c0000004e0100004f010000
+    CEORooms: b4060000
+    Defense: 03010000
+    Objectives:
+    - BinaryIds: e700000082020000
+      ObjectiveId: spaceScaner
+    - BinaryIds: e800000081020000
+      ObjectiveId: relicvarium
+    - BinaryIds: e9000000
+      ObjectiveId: serverStation
+    - BinaryIds: 4401000083020000
+      ObjectiveId: cargoBlock
+    - BinaryIds: e3020000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 8b030000
+      ObjectiveId: EscortBunker
+  - Folder: BusinessOrbital
+    ShuttlesArrival: 09010000
+    Shuttles: fa0000007802000079020000
+    Elevators: 47000000f90000007a020000
+    Ladders:
+    Common: 42000000430000004400000048000000fb000000fc000000fd00000007010000700100007101000072010000b3010000
+    Corridors: 4500000046000000720200007302000074020000750200007602000077020000
+    CEORooms: b5060000
+    Defense: 13010000
+    Objectives:
+    - BinaryIds: 04010000
+      ObjectiveId: serverStation
+    - BinaryIds: 050100007b020000
+      ObjectiveId: relicvarium
+    - BinaryIds: 060100007e020000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 450100007c020000
+      ObjectiveId: cargoBlock
+    - BinaryIds: e2020000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 8a030000
+      ObjectiveId: EscortBunker
+  - Folder: PrisonOrbital
+    ShuttlesArrival: 0a010000
+    Shuttles: ec000000
+    Elevators: 4d0000006c00000026010000270100005301000054010000
+    Ladders:
+    Common: 490000004a0000004b0000004c0000004e0000004f0000005000000056000000190100002801000083010000ee070000ef070000
+    Corridors: 5100000052000000ae090000af090000b0090000b1090000
+    CEORooms: b6060000
+    Defense: 14010000
+    Objectives:
+    - BinaryIds: 02010000
+      ObjectiveId: relicvarium
+    - BinaryIds: 1a010000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 46010000
+      ObjectiveId: serverStation
+    - BinaryIds: 47010000
+      ObjectiveId: cargoBlock
+    - BinaryIds: e1020000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 89030000
+      ObjectiveId: EscortBunker
+  - Folder: MercurySurface
+    ShuttlesArrival: 5f000000
+    Shuttles: 61000000
+    Elevators: 57000000620000002b0100006f010000
+    Ladders:
+    Common: 5a0000005b0000005c000000290100002a0100002c0100002d0100002e01000084010000fb030000fc030000fd03000010040000110400001204000013040000
+    Corridors: 580000005900000014040000150400001604000017040000190400001a040000
+    CEORooms: b7060000
+    Defense: 18010000
+    Objectives:
+    - BinaryIds: 15010000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 16010000
+      ObjectiveId: relicvarium
+    - BinaryIds: 17010000
+      ObjectiveId: serverStation
+    - BinaryIds: 48010000
+      ObjectiveId: cargoBlock
+    - BinaryIds: e0020000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 88030000
+      ObjectiveId: EscortBunker
+  - Folder: GannixTemple
+    ShuttlesArrival:
+    Shuttles:
+    Elevators: 6a000000fa080000fb080000fc080000fd080000
+    Ladders:
+    Common: 63000000640000006500000066000000670000006b0000007a000000090900000a0900000b0900000c0900000d0900000e090000
+    Corridors: 6800000069000000f6080000f7080000f8080000f9080000020a0000
+    CEORooms: 08090000
+    Defense:
+    Objectives:
+    - BinaryIds: fe080000
+      ObjectiveId: RitualPlace
+    - BinaryIds: ff08000000090000
+      ObjectiveId: relicvarium
+    - BinaryIds: 0109000002090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 0309000004090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 0509000006090000
+      ObjectiveId: serverStation
+    - BinaryIds: 07090000
+      ObjectiveId: EscortBunker
+  - Folder: PeacefulStations
+    ShuttlesArrival: 7d0000007f0000008100000083000000850000008a0000008c0000008f00000091000000930000009500000097000000990000009b0000009d0000009f000000a1000000a3000000a5000000a7000000aa000000ac000000ae000000b0000000b2000000b5000000b8000000bb000000bd000000bf000000c1000000c3000000c5000000c7000000c9000000cb000000cd000000d0000000d2000000d4000000d6000000d8000000da000000dc000000e0000000e1000000e3000000e500000087010000890100008b0100008d0100008f010000920100009501000097010000990100009b0100009d0100009f010000e5020000e7020000e9020000eb020000a1030000ef030000f1030000f3030000f5030000f703000090040000910400009304000095040000960400009704000098040000990400009f040000a0040000a1040000a5040000a6040000a7040000a8040000a9040000af040000b1040000b304000001050000030500001d0500003c0500003d0500003e0500003f050000
+    Shuttles: 7c0000007e000000800000008200000084000000890000008b0000008e00000090000000920000009400000096000000980000009a0000009c0000009e000000a0000000a2000000a4000000a6000000a9000000ab000000ad000000af000000b1000000b4000000b9000000bc000000be000000c0000000c2000000c4000000c6000000c8000000ca000000cc000000cf000000d1000000d3000000d5000000d7000000d9000000db000000dd000000df000000e2000000e4000000e6000000880100008a0100008c0100008e010000900100009401000096010000980100009a0100009c0100009e010000a0010000e6020000e8020000ea020000ec020000a2030000f0030000f2030000f4030000f6030000f803000092040000940400009a0400009b0400009c0400009d0400009e040000a2040000a3040000a4040000aa040000ab040000ac040000ad040000ae040000b0040000b2040000b404000002050000040500004005000041050000420500004305000044050000
+    Elevators:
+    Ladders:
+    Common:
+    Corridors:
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: StationOrbital
+    ShuttlesArrival: 0f010000
+    Shuttles: 10010000d1020000
+    Elevators: ed000000ee0000002001000021010000c9020000ca020000
+    Ladders:
+    Common: f1000000f2000000f3000000f4000000f5000000f6000000f7000000f80000001c0100001d010000220100002301000024010000250100006e010000cb020000cc020000cd020000ce020000cf020000d002000061070000
+    Corridors: ef000000f00000001e0100001f010000c7020000c8020000
+    CEORooms: b8060000
+    Defense: 11010000
+    Objectives:
+    - BinaryIds: ff000000
+      ObjectiveId: relicvarium
+    - BinaryIds: 00010000
+      ObjectiveId: serverStation
+    - BinaryIds: 01010000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 49010000
+      ObjectiveId: cargoBlock
+    - BinaryIds: df020000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 87030000
+      ObjectiveId: EscortBunker
+  - Folder: MarsSurface
+    ShuttlesArrival: 42010000
+    Shuttles: 41010000a7020000a8020000
+    Elevators: 2f0100003a0100003b0100003c010000
+    Ladders:
+    Common: 30010000310100003401000035010000360100003701000038010000390100006d010000fa030000fe030000ff03000018040000
+    Corridors: 320100003301000098020000990200009a0200009b0200009c0200009d0200009e0200009f020000
+    CEORooms: b9060000
+    Defense: 40010000
+    Objectives:
+    - BinaryIds: 3d010000ab020000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 3e010000a5020000
+      ObjectiveId: relicvarium
+    - BinaryIds: 3f010000a9020000
+      ObjectiveId: serverStation
+    - BinaryIds: 4a010000aa020000
+      ObjectiveId: cargoBlock
+    - BinaryIds: de020000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 86030000
+      ObjectiveId: EscortBunker
+  - Folder: Magnum
+    ShuttlesArrival:
+    Shuttles:
+    Elevators: 55010000560100005701000058010000
+    Ladders:
+    Common:
+    Corridors:
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: PhobosRougeCity
+    ShuttlesArrival: 6101000049050000
+    Shuttles: 600100004a050000
+    Elevators: 590100004b0500003d07000070070000770700007b0700007c070000
+    Ladders: 5b0100005c010000
+    Common: 5d0100005e0100005f010000640100006501000066010000670100007d01000085010000e70300000a0500000b0500000c0500000d0500000e0500000f050000100500004c0500004d0500004e0500004f0500005005000051050000520500003a0700003b0700003c0700003f0700004007000041070000420700004407000045070000460700007107000072070000730700007407000075070000780700007d0700007e0700007f070000800700008107000082070000830700008407000085070000860700008d0700008e0700008f070000900700009107000092070000
+    Corridors: 62010000630100003e0700004307000076070000790700007a0700008707000088070000890700008a0700008b0700008c070000
+    CEORooms:
+    Defense:
+    Objectives:
+    - BinaryIds: 86010000
+      ObjectiveId: serverStation
+  - Folder: MoonSurface
+    ShuttlesArrival: 6b010000
+    Shuttles: 6a010000b4020000b5020000
+    Elevators: 5a01000068010000
+    Ladders:
+    Common: 690100006c01000078010000790100007a010000bf020000c0020000c1020000c20200000c0400000d0400000e0400000f0400002406000025060000260600002706000028060000
+    Corridors: 7b0100007c010000bb020000bc020000bd020000be020000
+    CEORooms: ba060000
+    Defense: 73010000
+    Objectives:
+    - BinaryIds: 74010000c3020000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 75010000c4020000
+      ObjectiveId: serverStation
+    - BinaryIds: 76010000c5020000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 77010000c6020000
+      ObjectiveId: relicvarium
+    - BinaryIds: dd020000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 85030000
+      ObjectiveId: EscortBunker
+  - Folder: SinkholeOasis
+    ShuttlesArrival:
+    Shuttles:
+    Elevators:
+    Ladders: a1010000
+    Common: a4010000a5010000a6010000ad020000ae020000af020000b0020000b1020000
+    Corridors: a2010000a3010000
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: UseYourHead
+    ShuttlesArrival: a8010000
+    Shuttles: a7010000
+    Elevators: a901000093070000
+    Ladders:
+    Common: ac010000ad010000b6020000b7020000b8020000b90200009407000095070000960700009707000098070000990700009a0700009b0700009c0700009d0700009e070000
+    Corridors: aa010000ab010000
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: RuinsOfAncient
+    ShuttlesArrival: af010000
+    Shuttles: b0010000
+    Elevators: b2010000140700001507000020070000
+    Ladders:
+    Common: ae010000b10100000e0700000f0700001007000011070000120700001307000018070000190700001a0700001b0700001c0700001d0700001e0700001f0700002107000024070000
+    Corridors: 16070000170700002207000023070000
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: CommAndAnarch
+    ShuttlesArrival: ac020000
+    Shuttles: d2010000
+    Elevators: e7010000140200001d0200001e0200001f02000059020000b2020000b3020000
+    Ladders: 5e0200006202000084020000900200009602000097020000
+    Common: d1010000d3010000d5010000d6010000d7010000d9010000db010000dd010000de010000e2010000e3010000e4010000e5010000ed010000ee010000ef010000f0010000f1010000f2010000f3010000f4010000f5010000f6010000f7010000f8010000f9010000fa010000fb010000fc010000fd010000fe010000290200002a0200002b0200002c0200002d020000330200003402000035020000360200003702000038020000390200003a0200003c0200003d0200003e0200003f02000040020000410200004202000043020000540200005602000057020000580200005a0200005b0200005c0200005d0200005f020000600200006102000063020000640200006502000066020000670200006c0200006d0200006e0200006f020000700200008b0200008c0200008d0200008e0200008f0200009102000092020000930200009402000095020000
+    Corridors: 85020000860200008702000088020000890200008a0200004707000048070000490700004a0700004b0700004c0700004d0700004e070000
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: Manifesto
+    ShuttlesArrival:
+    Shuttles: d8020000
+    Elevators: da020000fa020000fb020000090300000e030000
+    Ladders:
+    Common: d9020000fc020000fd020000fe020000ff020000000300000103000002030000030300000403000005030000060300000f0300001003000011030000120300001303000014030000bf030000c0030000c1030000c2030000c3030000c4030000c5030000ca030000cb030000cc030000cd030000
+    Corridors: f8020000f902000007030000080300000a0300000b0300000c0300000d030000bd030000be030000c6030000c7030000c8030000c9030000
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: PoisonTrial
+    ShuttlesArrival:
+    Shuttles: dc020000
+    Elevators:
+    Ladders:
+    Common:
+    Corridors:
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: CereraSurface
+    ShuttlesArrival: 94030000
+    Shuttles: ee0200001b030000ce030000
+    Elevators: ef020000d5030000
+    Ladders:
+    Common: ed0200001703000018030000190300001a0300008d030000d3030000d6030000d7030000d8030000d9030000da030000f90300000104000002040000060400000704000008040000090400002c0600002d0600002e0600002f06000030060000
+    Corridors: f0020000f1020000cf030000d0030000d1030000d2030000e90300000a0400000b040000
+    CEORooms: bb060000
+    Defense: 93030000
+    Objectives:
+    - BinaryIds: 8e030000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 8f030000
+      ObjectiveId: serverStation
+    - BinaryIds: 90030000
+      ObjectiveId: relicvarium
+    - BinaryIds: 91030000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 92030000
+      ObjectiveId: RitualPlace
+  - Folder: CovertOps
+    ShuttlesArrival: 1c030000
+    Shuttles: 1d030000
+    Elevators: 1e030000230300002c03000034030000
+    Ladders: 1f0300002803000029030000320300003303000035030000
+    Common: f202000020030000210300002203000026030000270300002a0300002b0300002d0300002e0300002f030000300300003103000025070000260700002707000028070000290700002a0700002b0700002c0700002d0700002e0700002f07000030070000370700003807000039070000dd070000de070000
+    Corridors: 240300002503000095030000960300009703000098030000990300009a0300009b0300009c030000310700003207000033070000340700003507000036070000
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: GhoulShip
+    ShuttlesArrival: e6030000
+    Shuttles: 3c030000
+    Elevators: 4a0300004b030000590300005a0300005c0300006e03000080030000
+    Ladders:
+    Common: 3e0300003f030000400300004103000042030000430300004403000045030000460300004703000048030000490300004c0300004d0300004e0300004f0300005003000051030000520300005303000054030000550300005603000057030000580300005b0300005d0300005e0300005f030000600300006103000062030000630300006403000065030000660300006703000068030000690300006a0300006b0300006c03000075030000760300007703000078030000790300007a0300007b0300007c0300007d0300007e0300007f03000081030000820300008303000084030000
+    Corridors: 360300003703000038030000390300003a0300003b0300006f0300007003000071030000720300007303000074030000b9030000ba030000bb030000bc030000
+    CEORooms:
+    Defense:
+    Objectives:
+    - BinaryIds: 6d030000
+      ObjectiveId: serverStation
+  - Folder: SpaceportOrbital
+    ShuttlesArrival: a6030000
+    Shuttles: a7030000
+    Elevators: 9d030000af030000db030000ed030000
+    Ladders:
+    Common: b2030000b3030000b4030000b5030000b6030000b7030000b8030000e2030000e3030000e4030000e5030000ea030000ee03000000040000030400000404000005040000
+    Corridors: 9e0300009f030000b0030000b1030000dc030000dd030000de030000df030000e0030000e1030000e8030000
+    CEORooms: bc060000
+    Defense: a8030000
+    Objectives:
+    - BinaryIds: a9030000
+      ObjectiveId: serverStation
+    - BinaryIds: aa030000
+      ObjectiveId: spaceScaner
+    - BinaryIds: ab030000
+      ObjectiveId: cargoBlock
+    - BinaryIds: ac030000
+      ObjectiveId: relicvarium
+    - BinaryIds: ad030000
+      ObjectiveId: RitualPlace
+    - BinaryIds: ae030000
+      ObjectiveId: EscortBunker
+  - Folder: IndustrialOrbital
+    ShuttlesArrival: a4030000
+    Shuttles: 37040000
+    Elevators: a003000038040000
+    Ladders:
+    Common: 23040000240400002504000026040000270400002a0400002b0400002c0400002d0400002e0400002f040000300400003104000032040000330400003404000035040000360400004a0400004c0400004d040000
+    Corridors: 1b0400001c0400001d0400001e0400001f0400002004000021040000220400002804000029040000
+    CEORooms: bd060000
+    Defense: 5c040000
+    Objectives:
+    - BinaryIds: 4e040000
+      ObjectiveId: EscortBunker
+    - BinaryIds: 4f040000
+      ObjectiveId: relicvarium
+    - BinaryIds: 50040000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 5104000052040000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 5304000054040000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 05050000
+      ObjectiveId: serverStation
+  - Folder: Industrial
+    ShuttlesArrival: 68040000
+    Shuttles: 42040000
+    Elevators: a3030000480400004904000065040000
+    Ladders:
+    Common: 4104000043040000440400004504000046040000470400004b0400005e0400005f04000060040000610400006204000063040000640400006604000067040000690400006a0400006b0400006c040000
+    Corridors: 390400003a0400003b0400003c0400003d0400003e0400003f04000040040000
+    CEORooms: be060000
+    Defense: 5d040000
+    Objectives:
+    - BinaryIds: 55040000
+      ObjectiveId: EscortBunker
+    - BinaryIds: 56040000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 5704000058040000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 59040000
+      ObjectiveId: relicvarium
+    - BinaryIds: 5a0400005b040000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 06050000
+      ObjectiveId: serverStation
+  - Folder: EuropaSurface
+    ShuttlesArrival: 88040000
+    Shuttles: 70040000
+    Elevators: 7b04000087040000
+    Ladders:
+    Common: 6d0400007704000078040000790400007a0400007c0400008104000085040000860400008a0400008b0400008c0400008d0400008e0400008f040000
+    Corridors: 6e0400006f040000710400007204000073040000740400007504000076040000
+    CEORooms: bf060000
+    Defense: 89040000
+    Objectives:
+    - BinaryIds: 7d040000
+      ObjectiveId: EscortBunker
+    - BinaryIds: 7e040000
+      ObjectiveId: relicvarium
+    - BinaryIds: 7f04000080040000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 82040000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 8304000084040000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 07050000
+      ObjectiveId: serverStation
+  - Folder: LaboratoryOrbital
+    ShuttlesArrival: b6040000
+    Shuttles: b8040000e9070000
+    Elevators: b5040000c2040000
+    Ladders:
+    Common: c1040000c3040000c4040000c5040000c6040000c7040000c8040000c9040000ca040000cb040000cc040000cd040000ce040000cf040000d0040000
+    Corridors: b9040000ba040000bb040000bc040000bd040000be040000bf040000c0040000
+    CEORooms: c0060000
+    Defense: b7040000
+    Objectives:
+    - BinaryIds: d1040000
+      ObjectiveId: EscortBunker
+    - BinaryIds: d2040000d3040000
+      ObjectiveId: cargoBlock
+    - BinaryIds: d4040000d5040000
+      ObjectiveId: spaceScaner
+    - BinaryIds: d6040000
+      ObjectiveId: relicvarium
+    - BinaryIds: d7040000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 08050000
+      ObjectiveId: serverStation
+  - Folder: Laboratory
+    ShuttlesArrival: f4040000
+    Shuttles: f5040000
+    Elevators: d8040000da040000dc040000ec04000000050000
+    Ladders:
+    Common: d9040000db040000dd040000de040000df040000e0040000e2040000ed040000ef040000f7040000f8040000f9040000fa040000fb040000fc040000fd040000fe040000ff040000
+    Corridors: e3040000e4040000e5040000e6040000e7040000e8040000e9040000ea040000
+    CEORooms: c1060000
+    Defense: f6040000
+    Objectives:
+    - BinaryIds: e1040000eb040000
+      ObjectiveId: spaceScaner
+    - BinaryIds: ee040000
+      ObjectiveId: EscortBunker
+    - BinaryIds: f0040000f1040000
+      ObjectiveId: cargoBlock
+    - BinaryIds: f2040000
+      ObjectiveId: relicvarium
+    - BinaryIds: f3040000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 09050000
+      ObjectiveId: serverStation
+  - Folder: CallistoSurface
+    ShuttlesArrival: 1c050000
+    Shuttles: 1e050000
+    Elevators: 1b05000021050000
+    Ladders:
+    Common: 2205000023050000250500002c0500002d0500002e0500002f050000300500003105000032050000330500003405000035050000360500003705000038050000390500003a0500003b050000
+    Corridors: 1105000012050000130500001405000015050000160500001705000018050000190500001a050000
+    CEORooms: c2060000
+    Defense: 1f050000
+    Objectives:
+    - BinaryIds: 200500002a050000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 2405000029050000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 26050000
+      ObjectiveId: EscortBunker
+    - BinaryIds: 27050000
+      ObjectiveId: relicvarium
+    - BinaryIds: 28050000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 2b050000
+      ObjectiveId: serverStation
+  - Folder: HISUnveiled
+    ShuttlesArrival: 53050000
+    Shuttles: 54050000
+    Elevators: 7a0500007b0500007c0500007d0500007e050000
+    Ladders:
+    Common: 5b0500005c0500005d0500005e0500005f050000600500006105000062050000690500006a0500006b0500006c0500006d0500006e0500006f05000070050000710500007205000073050000740500007705000078050000790500007f050000800500008105000082050000830500008405000085050000860500008705000088050000890500008a0500008b0500008c0500008d0500008e05000092050000930500009405000095050000960500009705000098050000990500009f070000a0070000a1070000
+    Corridors: 55050000560500005705000058050000590500005a0500006305000064050000650500006605000067050000680500007505000076050000
+    CEORooms:
+    Defense:
+    Objectives:
+    - BinaryIds: 90050000
+      ObjectiveId: chipTerminal
+    - BinaryIds: 91050000
+      ObjectiveId: questReactorTerminal
+  - Folder: IronBroom
+    ShuttlesArrival: 9a050000
+    Shuttles: 9b050000a1050000
+    Elevators: 9c0500009d050000
+    Ladders: 9f050000a0050000
+    Common: ab050000030600000406000005060000060600000706000008060000090600000a0600000b0600000c0600000d0600000e0600000f060000100600001106000012060000130600001406000015060000160600001706000018060000190600001a0600001b0600001c0600001d0600001e0600001f06000020060000210600002206000023060000290600002a0600002b060000c5060000c6060000c7060000c80600004f070000500700005207000053070000540700005507000056070000590700005a0700005b0700005c0700005f0700006007000062070000630700006407000065070000660700006707000068070000690700006a0700006b0700006c0700006d0700006e0700006f070000
+    Corridors: a3050000a4050000a5050000a6050000a7050000a80500005107000057070000580700005d0700005e070000
+    CEORooms:
+    Defense:
+    Objectives:
+    - BinaryIds: 9e050000
+      ObjectiveId: serverStation
+  - Folder: IcePick
+    ShuttlesArrival: a2050000
+    Shuttles: aa050000
+    Elevators: a9050000ac050000ad050000b0050000b705000057060000
+    Ladders:
+    Common: b8050000b9050000ba050000bb050000bc050000bd050000be050000bf050000c0050000c10500003106000032060000330600003406000035060000360600003706000038060000390600003a0600003b0600003c0600003d0600003e0600003f060000400600004106000042060000430600004406000045060000460600004706000048060000490600004a0600004b0600004c0600004d0600004e0600004f06000050060000510600005206000053060000540600005506000056060000c9060000ca060000a9070000aa070000ab070000ac070000ad070000ae070000af070000b0070000b1070000b2070000b3070000b4070000b5070000b6070000b7070000
+    Corridors: ae050000af050000b1050000b2050000b3050000b4050000b5050000b6050000a2070000a3070000a4070000a5070000a6070000a7070000a8070000
+    CEORooms:
+    Defense:
+    Objectives: []
+  - Folder: Beacon
+    ShuttlesArrival: c2050000
+    Shuttles: c3050000
+    Elevators: c4050000c5070000c6070000d0070000d1070000
+    Ladders:
+    Common: c5050000c6050000c7050000c8050000c9050000cb050000cc050000cd050000ce0500008d0600008e0600008f060000900600009106000092060000930600009406000095060000960600009706000098060000990600009a0600009b0600009c0600009d0600009e0600009f060000a0060000a1060000a2060000a3060000a4060000a5060000a6060000a7060000a8060000a9060000aa060000ab060000ac060000ad060000ae060000af060000b0060000b1060000b2060000cb060000cc060000cd060000ce060000cf060000d0060000d1060000d2060000d3060000d4060000be070000bf070000c0070000c3070000c4070000ca070000cb070000cc070000cd070000ce070000cf070000d2070000d3070000d4070000d5070000d6070000d7070000d8070000d9070000da070000db070000dc070000
+    Corridors: cf050000d0050000b8070000b9070000ba070000bb070000bc070000bd070000c1070000c2070000c7070000c8070000c9070000
+    CEORooms:
+    Defense:
+    Objectives:
+    - BinaryIds: ca050000
+      ObjectiveId: matrix_server
+  - Folder: SacredFlame
+    ShuttlesArrival: d1050000
+    Shuttles: 58060000
+    Elevators: dc050000e30500005a0600005b0600005c0600005d060000
+    Ladders:
+    Common: d2050000d3050000d4050000d5050000d6050000d7050000d8050000d9050000da050000db050000dd050000de050000df050000e0050000e1050000590600005e0600005f060000600600006106000062060000630600006406000065060000660600006706000068060000690600006a0600006b0600006c0600006d0600006e0600006f060000700600007106000072060000730600007406000075060000760600007706000078060000790600007a0600007b0600007c0600007d0600007e0600007f060000800600008106000082060000830600008406000085060000860600008706000088060000890600008a0600008b0600008c060000
+    Corridors:
+    CEORooms:
+    Defense:
+    Objectives:
+    - BinaryIds: e2050000
+      ObjectiveId: productionSystem
+  - Folder: MilitaryOrbital
+    ShuttlesArrival: e4050000
+    Shuttles: e5050000
+    Elevators: e6050000e7050000e8050000e9050000
+    Ladders:
+    Common: ee050000ef050000f0050000f1050000f2050000f3050000f4050000f5050000f6050000f7050000f8050000f9050000fa050000fb050000fc050000
+    Corridors: ea050000eb050000ec050000ed050000
+    CEORooms: c3060000
+    Defense: 02060000
+    Objectives:
+    - BinaryIds: fd050000
+      ObjectiveId: relicvarium
+    - BinaryIds: fe050000
+      ObjectiveId: serverStation
+    - BinaryIds: ff050000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 00060000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 01060000
+      ObjectiveId: EscortBunker
+    - BinaryIds: c4060000
+      ObjectiveId: RitualPlace
+  - Folder: VenusCity
+    ShuttlesArrival: da060000
+    Shuttles: d9060000
+    Elevators: e7060000db090000
+    Ladders:
+    Common: db060000e406000008080000090800000a0800000b0800000c080000e0090000e1090000e2090000e3090000e4090000e5090000
+    Corridors: e5060000e6060000dc090000dd090000de090000df090000
+    CEORooms: e2060000
+    Defense: dc060000
+    Objectives:
+    - BinaryIds: dd060000d8090000
+      ObjectiveId: relicvarium
+    - BinaryIds: de060000d9090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: df060000f6060000
+      ObjectiveId: cargoBlock
+    - BinaryIds: e0060000
+      ObjectiveId: RitualPlace
+    - BinaryIds: e1060000
+      ObjectiveId: EscortBunker
+    - BinaryIds: e3060000da090000
+      ObjectiveId: serverStation
+  - Folder: RouterOrbital
+    ShuttlesArrival: e9060000
+    Shuttles: e8060000
+    Elevators: eb060000ef060000b9090000ba090000bb090000
+    Ladders:
+    Common: ec060000bc090000bd090000be090000bf090000c0090000c1090000c2090000c3090000c4090000
+    Corridors: f7060000f8060000b2090000b3090000b4090000b5090000
+    CEORooms: f1060000
+    Defense: ea060000
+    Objectives:
+    - BinaryIds: ed060000b7090000
+      ObjectiveId: serverStation
+    - BinaryIds: ee060000b6090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: f0060000
+      ObjectiveId: EscortBunker
+    - BinaryIds: f2060000f3060000
+      ObjectiveId: cargoBlock
+    - BinaryIds: f4060000b8090000
+      ObjectiveId: relicvarium
+    - BinaryIds: f5060000
+      ObjectiveId: RitualPlace
+  - Folder: VenusFarm
+    ShuttlesArrival: fa060000
+    Shuttles: f9060000
+    Elevators: fc060000ea090000eb090000
+    Ladders:
+    Common: fd060000fe060000ff060000f0090000f1090000f2090000f3090000f4090000f5090000f6090000f7090000f8090000f9090000fa090000
+    Corridors: 0607000007070000e6090000e7090000e8090000e9090000
+    CEORooms: 00070000
+    Defense: fb060000
+    Objectives:
+    - BinaryIds: 01070000
+      ObjectiveId: EscortBunker
+    - BinaryIds: 02070000ec090000
+      ObjectiveId: relicvarium
+    - BinaryIds: 03070000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 04070000ed090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 05070000ee090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 08070000ef090000
+      ObjectiveId: serverStation
+  - Folder: MercuryMine
+    ShuttlesArrival: 63080000
+    Shuttles: 09070000
+    Elevators: 4109000042090000430900004409000045090000
+    Ladders:
+    Common: 6408000065080000660800006708000068080000690800006a0800006b0800006c0800006d08000040090000
+    Corridors: 0a0700000b0700003c0900003d0900003e0900003f090000
+    CEORooms: 0c070000
+    Defense:
+    Objectives:
+    - BinaryIds: 0d070000
+      ObjectiveId: EscortBunker
+    - BinaryIds: 46090000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 4709000048090000
+      ObjectiveId: relicvarium
+    - BinaryIds: 490900004a090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 4b0900004c090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 4d0900004e090000
+      ObjectiveId: serverStation
+  - Folder: VenusTemple
+    ShuttlesArrival: df070000
+    Shuttles: e0070000
+    Elevators: fc090000fd090000fe090000
+    Ladders:
+    Common: 0e0a00000f0a0000100a0000110a0000120a0000130a0000140a0000150a0000160a0000170a0000
+    Corridors: ff090000000a0000010a0000030a0000040a0000050a0000
+    CEORooms:
+    Defense: fb090000
+    Objectives:
+    - BinaryIds: 060a0000070a0000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 080a0000090a0000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 0a0a00000b0a0000
+      ObjectiveId: serverStation
+    - BinaryIds: 0c0a00000d0a0000
+      ObjectiveId: relicvarium
+  - Folder: MoonCity
+    ShuttlesArrival: e1070000
+    Shuttles: e2070000
+    Elevators: 600900006109000062090000
+    Ladders:
+    Common: 7109000072090000730900007409000075090000760900007709000078090000
+    Corridors: 630900006409000065090000660900006709000068090000
+    CEORooms:
+    Defense: 5f090000
+    Objectives:
+    - BinaryIds: 690900006a090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 6b0900006c090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 6d0900006e090000
+      ObjectiveId: serverStation
+    - BinaryIds: 6f09000070090000
+      ObjectiveId: relicvarium
+  - Folder: MarsCity
+    ShuttlesArrival: e3070000
+    Shuttles: e4070000
+    Elevators: 100900001109000012090000
+    Ladders:
+    Common: 2109000022090000230900002409000025090000260900002709000028090000
+    Corridors: 130900001409000015090000160900001709000018090000
+    CEORooms:
+    Defense: 0f090000
+    Objectives:
+    - BinaryIds: 190900001a090000
+      ObjectiveId: relicvarium
+    - BinaryIds: 1b0900001c090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 1d0900001e090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 1f09000020090000
+      ObjectiveId: serverStation
+  - Folder: Military
+    ShuttlesArrival: ea070000
+    Shuttles: eb070000
+    Elevators: ec070000fd070000fe0700005309000054090000
+    Ladders:
+    Common: f7070000f807000055090000560900005709000058090000590900005a0900005b0900005c0900005d0900005e090000
+    Corridors: f9070000fa070000fb070000fc070000
+    CEORooms: f1070000
+    Defense: ed070000
+    Objectives:
+    - BinaryIds: f0070000
+      ObjectiveId: RitualPlace
+    - BinaryIds: f2070000
+      ObjectiveId: EscortBunker
+    - BinaryIds: f30700004f090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: f407000050090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: f507000051090000
+      ObjectiveId: serverStation
+    - BinaryIds: f607000052090000
+      ObjectiveId: relicvarium
+  - Folder: MarsMine
+    ShuttlesArrival: 4f080000
+    Shuttles: 4e080000
+    Elevators: ff0700002d0900002e0900002f09000030090000
+    Ladders:
+    Common: 500800005108000052080000530800005408000055080000560800005708000058080000590800005a0800005b0800005c080000
+    Corridors: 5f08000060080000290900002a0900002b0900002c090000
+    CEORooms: 3b090000
+    Defense:
+    Objectives:
+    - BinaryIds: 31090000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 3209000033090000
+      ObjectiveId: relicvarium
+    - BinaryIds: 3409000035090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 3609000037090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 3809000039090000
+      ObjectiveId: serverStation
+    - BinaryIds: 3a090000
+      ObjectiveId: EscortBunker
+  - Folder: MoonMine
+    ShuttlesArrival: 4c080000
+    Shuttles: 4d080000
+    Elevators: 000800007d0900007e0900007f09000080090000
+    Ladders:
+    Common: 3f080000400800004108000042080000430800004408000045080000460800004708000048080000490800004a0800004b080000
+    Corridors: 6108000062080000790900007a0900007b0900007c090000
+    CEORooms: 8b090000
+    Defense:
+    Objectives:
+    - BinaryIds: 81090000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 8209000083090000
+      ObjectiveId: relicvarium
+    - BinaryIds: 8409000085090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 8609000087090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 8809000089090000
+      ObjectiveId: serverStation
+    - BinaryIds: 8a090000
+      ObjectiveId: EscortBunker
+  - Folder: CereraMine
+    ShuttlesArrival:
+    Shuttles:
+    Elevators: 01080000210800002208000023080000
+    Ladders:
+    Common: 2408000025080000260800009f080000a0080000a1080000a2080000a3080000a4080000a5080000a6080000a7080000a8080000a9080000aa080000ab080000ac080000
+    Corridors: 27080000280800009b0800009c0800009d0800009e080000
+    CEORooms: 9a080000
+    Defense:
+    Objectives:
+    - BinaryIds: 290800002a080000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 2b080000
+      ObjectiveId: serverStation
+    - BinaryIds: 2c080000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 2d080000
+      ObjectiveId: relicvarium
+    - BinaryIds: 2e080000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 2f080000
+      ObjectiveId: EscortBunker
+  - Folder: EuropaMine
+    ShuttlesArrival: 3d080000
+    Shuttles: 3e080000
+    Elevators: 02080000d3080000d4080000d5080000d6080000
+    Ladders:
+    Common: 3b0800003c080000d7080000d8080000d9080000da080000db080000dc080000dd080000de080000df080000
+    Corridors: 5d0800005e080000cf080000d0080000d1080000d2080000
+    CEORooms: 3a080000
+    Defense: 180a0000
+    Objectives:
+    - BinaryIds: 30080000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 3108000032080000
+      ObjectiveId: relicvarium
+    - BinaryIds: 3308000034080000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 3508000036080000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 3708000038080000
+      ObjectiveId: serverStation
+    - BinaryIds: 39080000
+      ObjectiveId: EscortBunker
+  - Folder: Spaceport
+    ShuttlesArrival: 03080000
+    Shuttles: 86080000
+    Elevators: 8a0800008b080000c9090000ca090000cb090000
+    Ladders:
+    Common: 7e0800007f080000d0090000d1090000d2090000d3090000d4090000d5090000d6090000d7090000190a00001a0a0000
+    Corridors: 8008000081080000c5090000c6090000c7090000c8090000
+    CEORooms: 7d080000
+    Defense: 85080000
+    Objectives:
+    - BinaryIds: 82080000
+      ObjectiveId: EscortBunker
+    - BinaryIds: 83080000cc090000
+      ObjectiveId: relicvarium
+    - BinaryIds: 84080000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 87080000cd090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 88080000ce090000
+      ObjectiveId: serverStation
+    - BinaryIds: 89080000cf090000
+      ObjectiveId: spaceScaner
+  - Folder: Farm
+    ShuttlesArrival: 04080000
+    Shuttles: 6e0800006f080000
+    Elevators: e6080000e7080000e8080000e9080000ea080000
+    Ladders:
+    Common: 70080000710800007208000073080000740800007508000076080000770800007a0800007b0800007c080000e4080000e5080000
+    Corridors: 7808000079080000e0080000e1080000e2080000e3080000
+    CEORooms: f5080000
+    Defense:
+    Objectives:
+    - BinaryIds: eb080000
+      ObjectiveId: RitualPlace
+    - BinaryIds: ec080000ed080000
+      ObjectiveId: relicvarium
+    - BinaryIds: ee080000ef080000
+      ObjectiveId: spaceScaner
+    - BinaryIds: f0080000f1080000
+      ObjectiveId: cargoBlock
+    - BinaryIds: f2080000f3080000
+      ObjectiveId: serverStation
+    - BinaryIds: f4080000
+      ObjectiveId: EscortBunker
+  - Folder: Prison
+    ShuttlesArrival: 05080000
+    Shuttles:
+    Elevators: 8c0900008d0900008e0900008f09000090090000
+    Ladders:
+    Common: a2090000a3090000a4090000a5090000a6090000a7090000a8090000a9090000aa090000ab090000ac090000ad090000
+    Corridors: 910900009209000093090000940900009509000096090000
+    CEORooms: a1090000
+    Defense:
+    Objectives:
+    - BinaryIds: 97090000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 9809000099090000
+      ObjectiveId: relicvarium
+    - BinaryIds: 9a0900009b090000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 9c0900009d090000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 9e0900009f090000
+      ObjectiveId: serverStation
+    - BinaryIds: a0090000
+      ObjectiveId: EscortBunker
+  - Folder: Business
+    ShuttlesArrival: 06080000
+    Shuttles: 1408000015080000
+    Elevators: 130800001d0800001e0800009808000099080000
+    Ladders:
+    Common: 1b0800009008000091080000920800009308000094080000950800009608000097080000
+    Corridors: 16080000170800001f080000200800008c0800008d0800008e0800008f080000
+    CEORooms: 0d080000
+    Defense: 18080000
+    Objectives:
+    - BinaryIds: 0e080000
+      ObjectiveId: EscortBunker
+    - BinaryIds: 0f080000
+      ObjectiveId: RitualPlace
+    - BinaryIds: 1008000019080000
+      ObjectiveId: spaceScaner
+    - BinaryIds: 11080000
+      ObjectiveId: cargoBlock
+    - BinaryIds: 120800001a080000
+      ObjectiveId: relicvarium
+    - BinaryIds: 1c080000
+      ObjectiveId: serverStation
+  - Folder: Colony
+    ShuttlesArrival: 07080000
+    Shuttles: ad080000ae080000
+    Elevators: b5080000b6080000b7080000b8080000b9080000
+    Ladders:
+    Common: c5080000c6080000c7080000c8080000c9080000ca080000cb080000cc080000cd080000ce080000
+    Corridors: af080000b0080000b1080000b2080000b3080000b4080000
+    CEORooms: c4080000
+    Defense:
+    Objectives:
+    - BinaryIds: ba080000
+      ObjectiveId: RitualPlace
+    - BinaryIds: bb080000bc080000
+      ObjectiveId: relicvarium
+    - BinaryIds: bd080000be080000
+      ObjectiveId: spaceScaner
+    - BinaryIds: bf080000c0080000
+      ObjectiveId: cargoBlock
+    - BinaryIds: c1080000c2080000
+      ObjectiveId: serverStation
+    - BinaryIds: c3080000
+      ObjectiveId: EscortBunker

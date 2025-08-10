@@ -1,0 +1,2311 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852260bd7b600bba5c0fb9be36b73273, type: 3}
+  m_Name: TooltipIcons
+  m_EditorClassIdentifier:
+  _spritesheets:
+  - {fileID: 2800000, guid: 13cbee9016bd12e4fb15c050ff4037d8, type: 3}
+  - {fileID: 2800000, guid: cb24703b34f2dea4aa54c4202e415f23, type: 3}
+  - {fileID: 2800000, guid: d2cda92720d86dc4d8206e24de2f1ac0, type: 3}
+  - {fileID: 2800000, guid: 7c3772ea1ee59ec4092639a9237239a0, type: 3}
+  - {fileID: 2800000, guid: 29e9bc06d0a7b2746b8512d748a7a9cd, type: 3}
+  - {fileID: 2800000, guid: 0d941b645796b3b4bb661c884191b08f, type: 3}
+  - {fileID: 2800000, guid: 7f96f340d3c854349adb927281475d5a, type: 3}
+  - {fileID: 2800000, guid: 5a661acae7dbebb49a18de5f8a738af1, type: 3}
+  - {fileID: 2800000, guid: 469ca7f4fc6c0db498fe7f832a3b1ef8, type: 3}
+  - {fileID: 2800000, guid: 8983732c581f9b54194fef580d3bca5d, type: 3}
+  - {fileID: 2800000, guid: 9a372cd9f8916cd4383d89fe6baaa988, type: 3}
+  _entries:
+  - Sprite: {fileID: 21300000, guid: b85a5a3143d21ec48a7b82837b4edc03, type: 2}
+    Tag: damage_blunt
+    SpriteName: damage_0
+  - Sprite: {fileID: 21300000, guid: f070b936774ba08448f0489a0204a9bc, type: 2}
+    Tag: damage_chaos
+    SpriteName: damage_chaos_0
+  - Sprite: {fileID: 21300000, guid: 0f896e984c0860545b025f7b64b51e29, type: 2}
+    Tag: damage_pierce
+    SpriteName: damage_1
+  - Sprite: {fileID: 21300000, guid: f079712110127d249a5bb246e83cdb4f, type: 2}
+    Tag: damage_chaos_fixated
+    SpriteName: damage_chaos_1
+  - Sprite: {fileID: 21300000, guid: 90302a05bfb6e87458a41b30d18ca1ae, type: 2}
+    Tag: damage_lacer
+    SpriteName: damage_2
+  - Sprite: {fileID: 21300000, guid: c67922f6e2f58064ca025e8da68017d5, type: 2}
+    Tag: damage_chaos_red
+    SpriteName: damage_chaos_2
+  - Sprite: {fileID: 21300000, guid: 733f548cd356e7148b2a6113adad53bc, type: 2}
+    Tag: damage_fire
+    SpriteName: damage_3
+  - Sprite: {fileID: 21300000, guid: 5f681b8d0df84ee4fa36c53ef4b7df90, type: 2}
+    Tag: damage_chaos_resist
+    SpriteName: damage_chaos_3
+  - Sprite: {fileID: 21300000, guid: c8450f09f361af24293b2d9d53911474, type: 2}
+    Tag: damage_cold
+    SpriteName: damage_4
+  - Sprite: {fileID: 21300000, guid: 99d0982c902dc614285a006d48159f74, type: 2}
+    Tag: damage_chaos_resist_green
+    SpriteName: damage_chaos_4
+  - Sprite: {fileID: 21300000, guid: 12bf1f0a8a274f142920ae1e465cadad, type: 2}
+    Tag: damage_poison
+    SpriteName: damage_5
+  - Sprite: {fileID: 21300000, guid: d4d1e578b10c5bb43a29a0f4adb267c4, type: 2}
+    Tag: damage_chaos_immune
+    SpriteName: damage_chaos_5
+  - Sprite: {fileID: 21300000, guid: ced0d01eca1d80f44ba3551227f74099, type: 2}
+    Tag: damage_shock
+    SpriteName: damage_6
+  - Sprite: {fileID: 21300000, guid: 4e91d05eac2855e4fb3eb238b04ac80a, type: 2}
+    Tag: damage_chaos_immune_green
+    SpriteName: damage_chaos_6
+  - Sprite: {fileID: 21300000, guid: 634a39f5c459a404a956bcf6dd0d7b67, type: 2}
+    Tag:
+    SpriteName: damage_chaos_7
+  - Sprite: {fileID: 21300000, guid: d0ec992251499fe46a4fe7156c45adf0, type: 2}
+    Tag: damage_beam
+    SpriteName: damage_7
+  - Sprite: {fileID: 21300000, guid: b6d70771455966440ae465b86328b52b, type: 2}
+    Tag: damage_explosion
+    SpriteName: damage_8
+  - Sprite: {fileID: 21300000, guid: 3e0be08ed222c5744b0b58c62ffa8c17, type: 2}
+    Tag: damage_plasma
+    SpriteName: damage_9
+  - Sprite: {fileID: 21300000, guid: bcc0d5cee1793af4fba0dea538deb853, type: 2}
+    Tag: damage_blunt_fixated
+    SpriteName: damage_10
+  - Sprite: {fileID: 21300000, guid: d07bd5faadf0fab4aa2db2ac01908137, type: 2}
+    Tag: damage_pierce_fixated
+    SpriteName: damage_11
+  - Sprite: {fileID: 21300000, guid: 357c3d7352fb5c549aff98360bf6649b, type: 2}
+    Tag: damage_lacer_fixated
+    SpriteName: damage_12
+  - Sprite: {fileID: 21300000, guid: 5d4ce9d977e2f1a40a8c29ca53ef29d0, type: 2}
+    Tag: damage_fire_fixated
+    SpriteName: damage_13
+  - Sprite: {fileID: 21300000, guid: 4c5e3ac795cabc14f90a8483ecc1b6cf, type: 2}
+    Tag: damage_cold_fixated
+    SpriteName: damage_14
+  - Sprite: {fileID: 21300000, guid: c981bd45ee1a2404abf0628ddc87d291, type: 2}
+    Tag: damage_poison_fixated
+    SpriteName: damage_15
+  - Sprite: {fileID: 21300000, guid: 01aba0e20c7259140b25433c4e50972e, type: 2}
+    Tag: damage_shock_fixated
+    SpriteName: damage_16
+  - Sprite: {fileID: 21300000, guid: cfc90ba28c5082a468dca406d3a25b2e, type: 2}
+    Tag: damage_beam_fixated
+    SpriteName: damage_17
+  - Sprite: {fileID: 21300000, guid: 2a3bd835e138fd047a05cfe04d057aae, type: 2}
+    Tag: damage_explosion_fixated
+    SpriteName: damage_18
+  - Sprite: {fileID: 21300000, guid: c7d77fcf36737db448ee7990255d78a2, type: 2}
+    Tag: damage_plasma_fixated
+    SpriteName: damage_19
+  - Sprite: {fileID: 21300000, guid: 73fd70c934030bc4280a986f20d33abf, type: 2}
+    Tag: damage_blunt_red
+    SpriteName: damage_20
+  - Sprite: {fileID: 21300000, guid: a6ffe58d0fdb1e7499d8b631e5651449, type: 2}
+    Tag: damage_pierce_red
+    SpriteName: damage_21
+  - Sprite: {fileID: 21300000, guid: aa2c4e3a710cb234cbfe1115c45f8bf9, type: 2}
+    Tag: damage_lacer_red
+    SpriteName: damage_22
+  - Sprite: {fileID: 21300000, guid: 317eecda50079824cbf3a6128b4e2432, type: 2}
+    Tag: damage_fire_red
+    SpriteName: damage_23
+  - Sprite: {fileID: 21300000, guid: 5b5f355b28402144ea689272f086a96b, type: 2}
+    Tag: damage_cold_red
+    SpriteName: damage_24
+  - Sprite: {fileID: 21300000, guid: 3d39b2d1d7373544aa403c86df64dd6a, type: 2}
+    Tag: damage_poison_red
+    SpriteName: damage_25
+  - Sprite: {fileID: 21300000, guid: 85112c013ac8d7f459f44146f73ea98f, type: 2}
+    Tag: damage_shock_red
+    SpriteName: damage_26
+  - Sprite: {fileID: 21300000, guid: f2a1a2a311a2214498f2dbe4f9e3a30d, type: 2}
+    Tag: damage_beam_red
+    SpriteName: damage_27
+  - Sprite: {fileID: 21300000, guid: c3c236748b18d3143b70c48332aa4412, type: 2}
+    Tag: damage_explosion_red
+    SpriteName: damage_28
+  - Sprite: {fileID: 21300000, guid: 694349edd5268044292feace84eb8963, type: 2}
+    Tag: damage_plasma_red
+    SpriteName: damage_29
+  - Sprite: {fileID: 21300000, guid: 3080bbd7a6d002d46a564a414e922358, type: 2}
+    Tag: damage_blunt_resist
+    SpriteName: damage_30
+  - Sprite: {fileID: 21300000, guid: 67cb919cc513d4a4cae97e889e7a6ef1, type: 2}
+    Tag: damage_pierce_resist
+    SpriteName: damage_31
+  - Sprite: {fileID: 21300000, guid: 49e552aa5c8b7b4419d4464785d3ddb9, type: 2}
+    Tag: damage_lacer_resist
+    SpriteName: damage_32
+  - Sprite: {fileID: 21300000, guid: bda6d999209bd9740a20bcc54ba97481, type: 2}
+    Tag: damage_fire_resist
+    SpriteName: damage_33
+  - Sprite: {fileID: 21300000, guid: 8bb275b39a7f8a44c953212744a2dcab, type: 2}
+    Tag: damage_cold_resist
+    SpriteName: damage_34
+  - Sprite: {fileID: 21300000, guid: 7b0e7f199492bd14bae8aad955101e26, type: 2}
+    Tag: damage_poison_resist
+    SpriteName: damage_35
+  - Sprite: {fileID: 21300000, guid: 44f398d71c28e3c47afc34aa926de149, type: 2}
+    Tag: damage_shock_resist
+    SpriteName: damage_36
+  - Sprite: {fileID: 21300000, guid: da9ef0e23879f2c4d9840e2d3bbc5482, type: 2}
+    Tag: damage_beam_resist
+    SpriteName: damage_37
+  - Sprite: {fileID: 21300000, guid: 6eb4b8d10ce5c9e4a9a11dd91915e7bc, type: 2}
+    Tag: damage_explosion_resist
+    SpriteName: damage_38
+  - Sprite: {fileID: 21300000, guid: ed0a36c74b7567e4087f4183a66d0eb0, type: 2}
+    Tag: damage_plasma_resist
+    SpriteName: damage_39
+  - Sprite: {fileID: 21300000, guid: b948584f12dc6b940bbe586e42a7e317, type: 2}
+    Tag: damage_blunt_resist_green
+    SpriteName: damage_40
+  - Sprite: {fileID: 21300000, guid: e8e132b5933ba6d4682d1eeca7bf9d6b, type: 2}
+    Tag: damage_pierce_resist_green
+    SpriteName: damage_41
+  - Sprite: {fileID: 21300000, guid: 2531d4f5353606b4b8f4bc0a69a8c01c, type: 2}
+    Tag: damage_lacer_resist_green
+    SpriteName: damage_42
+  - Sprite: {fileID: 21300000, guid: c9ccdeb2010db3c42bb38e193630ea67, type: 2}
+    Tag: damage_fire_resist_green
+    SpriteName: damage_43
+  - Sprite: {fileID: 21300000, guid: d90ffbb5972fb1c4e99c4f71e59822ea, type: 2}
+    Tag: damage_cold_resist_green
+    SpriteName: damage_44
+  - Sprite: {fileID: 21300000, guid: e671f01634c65a84897e4edf72e950ba, type: 2}
+    Tag: damage_poison_resist_green
+    SpriteName: damage_45
+  - Sprite: {fileID: 21300000, guid: ae3db550b3fe22a4db405345cd2a127d, type: 2}
+    Tag: damage_shock_resist_green
+    SpriteName: damage_46
+  - Sprite: {fileID: 21300000, guid: c16ad7381bf7fc34282596c68d02ea84, type: 2}
+    Tag: damage_beam_resist_green
+    SpriteName: damage_47
+  - Sprite: {fileID: 21300000, guid: eb76c53612e1cf241923c7faaee74445, type: 2}
+    Tag: damage_explosion_resist_green
+    SpriteName: damage_48
+  - Sprite: {fileID: 21300000, guid: 96c5dcdebf8b74b4faca7bad7e226c6a, type: 2}
+    Tag: damage_plasma_resist_green
+    SpriteName: damage_49
+  - Sprite: {fileID: 21300000, guid: 7b3495212348e90458237faf9d820b52, type: 2}
+    Tag: damage_blunt_immune
+    SpriteName: damage_50
+  - Sprite: {fileID: 21300000, guid: 44996830b0c89f0499e7812ce8923ad8, type: 2}
+    Tag: damage_pierce_immune
+    SpriteName: damage_51
+  - Sprite: {fileID: 21300000, guid: 5f85aac5e32d1e846888f7c4d11f5eaf, type: 2}
+    Tag: damage_lacer_immune
+    SpriteName: damage_52
+  - Sprite: {fileID: 21300000, guid: d7ed38317b465784aa1a8d0ff9a343e6, type: 2}
+    Tag: damage_fire_immune
+    SpriteName: damage_53
+  - Sprite: {fileID: 21300000, guid: ad1312b2a7b112b4d9cbbf60656d172c, type: 2}
+    Tag: damage_cold_immune
+    SpriteName: damage_54
+  - Sprite: {fileID: 21300000, guid: ba6dabb0252f29946865bc5a2e8be702, type: 2}
+    Tag: damage_poison_immune
+    SpriteName: damage_55
+  - Sprite: {fileID: 21300000, guid: f68d87656f1447c4288b76367c57b987, type: 2}
+    Tag: damage_shock_immune
+    SpriteName: damage_56
+  - Sprite: {fileID: 21300000, guid: 3a39728461b063a4d89165ee7137e3b4, type: 2}
+    Tag: damage_beam_immune
+    SpriteName: damage_57
+  - Sprite: {fileID: 21300000, guid: 2ba8b916598dcb04ab3eb54bce33db5c, type: 2}
+    Tag: damage_explosion_immune
+    SpriteName: damage_58
+  - Sprite: {fileID: 21300000, guid: 764f965ba53b29a4087f9b8905c56625, type: 2}
+    Tag: damage_plasma_immune
+    SpriteName: damage_59
+  - Sprite: {fileID: 21300000, guid: 900df34b28a644a448e690272ce83d2c, type: 2}
+    Tag: damage_blunt_immune_green
+    SpriteName: damage_60
+  - Sprite: {fileID: 21300000, guid: 39c28dd9a2911cb4e864583c7b556fe8, type: 2}
+    Tag: damage_pierce_immune_green
+    SpriteName: damage_61
+  - Sprite: {fileID: 21300000, guid: 867b13a8dfdd7774794c47764fff89c1, type: 2}
+    Tag: damage_lacer_immune_green
+    SpriteName: damage_62
+  - Sprite: {fileID: 21300000, guid: efecb80ea66b9634eb9b1664b9fc297c, type: 2}
+    Tag: damage_fire_immune_green
+    SpriteName: damage_63
+  - Sprite: {fileID: 21300000, guid: b6a4d65628981864c9fc4f8000fc07e0, type: 2}
+    Tag: damage_cold_immune_green
+    SpriteName: damage_64
+  - Sprite: {fileID: 21300000, guid: 7eb42ce611b3a4240957b44a51d114c8, type: 2}
+    Tag: damage_poison_immune_green
+    SpriteName: damage_65
+  - Sprite: {fileID: 21300000, guid: a6e85b50ba636384d8b21be059e0aefb, type: 2}
+    Tag: damage_shock_immune_green
+    SpriteName: damage_66
+  - Sprite: {fileID: 21300000, guid: d867a2edd792cbc4ebe208b782d91ad8, type: 2}
+    Tag: damage_beam_immune_green
+    SpriteName: damage_67
+  - Sprite: {fileID: 21300000, guid: f202227a4618bc949a6e3f30d5686e52, type: 2}
+    Tag: damage_explosion_immune_green
+    SpriteName: damage_68
+  - Sprite: {fileID: 21300000, guid: 24a4c62e36941854cb29e3ad4da8852b, type: 2}
+    Tag: damage_plasma_immune_green
+    SpriteName: damage_69
+  - Sprite: {fileID: 21300000, guid: 913a85ee6f0af1449a4982aaf7ee20d6, type: 2}
+    Tag: statuseffect_infectionEffect_buff
+    SpriteName: statuseffects_0
+  - Sprite: {fileID: 21300000, guid: 4015957f1c25a8f419f540d90d766965, type: 2}
+    Tag: statuseffect_poisonEffect_buff
+    SpriteName: statuseffects_1
+  - Sprite: {fileID: 21300000, guid: 6d0b2a3c456be7442b3c2262381fe85d, type: 2}
+    Tag: statuseffect_morphineAddiction_buff
+    SpriteName: statuseffects_2
+  - Sprite: {fileID: 21300000, guid: e4f8b4575991b024ca3df5e9b427ced7, type: 2}
+    Tag: statuseffect_alcoholAddiction_buff
+    SpriteName: statuseffects_3
+  - Sprite: {fileID: 21300000, guid: 2d2bb44d3e06c714497006d877df5d24, type: 2}
+    Tag: statuseffect_nicotineAddiction_buff
+    SpriteName: statuseffects_4
+  - Sprite: {fileID: 21300000, guid: a50ee899c2e32d543a6e042c7acee503, type: 2}
+    Tag: statuseffect_gavaahAddiction_buff
+    SpriteName: statuseffects_5
+  - Sprite: {fileID: 21300000, guid: 284d07567131a0b489db9106bd421b59, type: 2}
+    Tag: statuseffect_coldEffect_buff
+    SpriteName: statuseffects_6
+  - Sprite: {fileID: 21300000, guid: 52d68d2f2f6ccb9469b3d5b675a0bae3, type: 2}
+    Tag: statuseffect_shockEffect_buff
+    SpriteName: statuseffects_7
+  - Sprite: {fileID: 21300000, guid: 3ea819edd4ad4a34b941cb56c04292c4, type: 2}
+    Tag: statuseffect_beamEffect_buff
+    SpriteName: statuseffects_8
+  - Sprite: {fileID: 21300000, guid: bd292689c081df04fbdd1ae757061337, type: 2}
+    Tag: statuseffect_infectionEffect_chance
+    SpriteName: statuseffects_9
+  - Sprite: {fileID: 21300000, guid: 19b5ca60514ca354eb28a06484262656, type: 2}
+    Tag: statuseffect_poisonEffect_chance
+    SpriteName: statuseffects_10
+  - Sprite: {fileID: 21300000, guid: 2edc760b71d78c4468ac5ec91a3aa4d1, type: 2}
+    Tag: statuseffect_morphineAddiction_chance
+    SpriteName: statuseffects_11
+  - Sprite: {fileID: 21300000, guid: d355a63000c4b494782233b95e00d83b, type: 2}
+    Tag: statuseffect_alcoholAddiction_chance
+    SpriteName: statuseffects_12
+  - Sprite: {fileID: 21300000, guid: 3521829db54715d4795781245a6d3f92, type: 2}
+    Tag: statuseffect_nicotineAddiction_chance
+    SpriteName: statuseffects_13
+  - Sprite: {fileID: 21300000, guid: 2ceab8913693cce48bc3360677a53bab, type: 2}
+    Tag: statuseffect_gavaahAddiction_chance
+    SpriteName: statuseffects_14
+  - Sprite: {fileID: 21300000, guid: b38bc185811e9014cbfdae952ce93ec8, type: 2}
+    Tag: statuseffect_coldEffect_chance
+    SpriteName: statuseffects_15
+  - Sprite: {fileID: 21300000, guid: cd08621ff0959de49b363b49a1aa3695, type: 2}
+    Tag: statuseffect_shockEffect_chance
+    SpriteName: statuseffects_16
+  - Sprite: {fileID: 21300000, guid: 6a9e37ce397e4de43b007baf4522b1a9, type: 2}
+    Tag: statuseffect_beamEffect_chance
+    SpriteName: statuseffects_17
+  - Sprite: {fileID: 21300000, guid: 679feaf94b3ba00498406f61d86ab911, type: 2}
+    Tag: statuseffect_infectionEffect_debuff
+    SpriteName: statuseffects_18
+  - Sprite: {fileID: 21300000, guid: 271f43772fc7dc2428e55bdf8e521870, type: 2}
+    Tag: statuseffect_poisonEffect_debuff
+    SpriteName: statuseffects_19
+  - Sprite: {fileID: 21300000, guid: 4eea52022a5081744b30b0bdab9a9a3f, type: 2}
+    Tag: statuseffect_morphineAddiction_debuff
+    SpriteName: statuseffects_20
+  - Sprite: {fileID: 21300000, guid: 23df21bec8103914aaabe6fc40973516, type: 2}
+    Tag: statuseffect_alcoholAddiction_debuff
+    SpriteName: statuseffects_21
+  - Sprite: {fileID: 21300000, guid: 9685222a6267a5947ba258a429e9f54f, type: 2}
+    Tag: statuseffect_nicotineAddiction_debuff
+    SpriteName: statuseffects_22
+  - Sprite: {fileID: 21300000, guid: 78220035a557f0842af4325b01ecca23, type: 2}
+    Tag: statuseffect_gavaahAddiction_debuff
+    SpriteName: statuseffects_23
+  - Sprite: {fileID: 21300000, guid: ba87c07431ef7dc42ba0cc7543aa1d9a, type: 2}
+    Tag: statuseffect_coldEffect_debuff
+    SpriteName: statuseffects_24
+  - Sprite: {fileID: 21300000, guid: c01cc14d79f925441b3fb8d731ace07e, type: 2}
+    Tag: statuseffect_shockEffect_debuff
+    SpriteName: statuseffects_25
+  - Sprite: {fileID: 21300000, guid: 67587272d974a3849839f6688eb561af, type: 2}
+    Tag: statuseffect_beamEffect_debuff
+    SpriteName: statuseffects_26
+  - Sprite: {fileID: 21300000, guid: 6dfb875cabb1e644a96d283dff9c465e, type: 2}
+    Tag: statuseffect_infectionEffect_immune
+    SpriteName: statuseffects_27
+  - Sprite: {fileID: 21300000, guid: 1670d85f376045143af427249605b331, type: 2}
+    Tag: statuseffect_poisonEffect_immune
+    SpriteName: statuseffects_28
+  - Sprite: {fileID: 21300000, guid: 3535a2f4193269b4c90ce5b2f8ae55b7, type: 2}
+    Tag: statuseffect_morphineAddiction_immune
+    SpriteName: statuseffects_29
+  - Sprite: {fileID: 21300000, guid: a4b9b95aec296fa44a16cf63f6ce691d, type: 2}
+    Tag: statuseffect_alcoholAddiction_immune
+    SpriteName: statuseffects_30
+  - Sprite: {fileID: 21300000, guid: adf1b8f1f35464543a1aef12769071d7, type: 2}
+    Tag: statuseffect_nicotineAddiction_immune
+    SpriteName: statuseffects_31
+  - Sprite: {fileID: 21300000, guid: c483d857aedf7174fa5651fa09813894, type: 2}
+    Tag: statuseffect_gavaahAddiction_immune
+    SpriteName: statuseffects_32
+  - Sprite: {fileID: 21300000, guid: 65bea84dc72e38d469f154b7886c6ba0, type: 2}
+    Tag: statuseffect_coldEffect_immune
+    SpriteName: statuseffects_33
+  - Sprite: {fileID: 21300000, guid: bd2553c9e5691324fb20af524b8aa83c, type: 2}
+    Tag: statuseffect_shockEffect_immune
+    SpriteName: statuseffects_34
+  - Sprite: {fileID: 21300000, guid: bc734a4311a79ee49be877d6a8a71cb2, type: 2}
+    Tag: statuseffect_beamEffect_immune
+    SpriteName: statuseffects_35
+  - Sprite: {fileID: 21300000, guid: a8a174f3c651b2c478ed638ee273a168, type: 2}
+    Tag: statuseffect_infectionEffect_immune_green
+    SpriteName: statuseffects_36
+  - Sprite: {fileID: 21300000, guid: 65669cc1dc512f94cb7b218628c6fd0e, type: 2}
+    Tag: statuseffect_poisonEffect_immune_green
+    SpriteName: statuseffects_37
+  - Sprite: {fileID: 21300000, guid: aea9889a61323274ea0afa8d6c79097a, type: 2}
+    Tag: statuseffect_morphineAddiction_immune_green
+    SpriteName: statuseffects_38
+  - Sprite: {fileID: 21300000, guid: f3eec1bc2917f2546b8d3cecf1343c27, type: 2}
+    Tag: statuseffect_alcoholAddiction_immune_green
+    SpriteName: statuseffects_39
+  - Sprite: {fileID: 21300000, guid: 999ed75e44525754b9e73cbcbc7b0dc5, type: 2}
+    Tag: statuseffect_nicotineAddiction_immune_green
+    SpriteName: statuseffects_40
+  - Sprite: {fileID: 21300000, guid: d5f9b95e2845bef47bbf0fc1f8b5a7a5, type: 2}
+    Tag: statuseffect_gavaahAddiction_immune_green
+    SpriteName: statuseffects_41
+  - Sprite: {fileID: 21300000, guid: 92750ecd055c7644ca3e5c745958c615, type: 2}
+    Tag: statuseffect_coldEffect_immune_green
+    SpriteName: statuseffects_42
+  - Sprite: {fileID: 21300000, guid: 44bffb6f83597ab40aca8b1f25fcba3e, type: 2}
+    Tag: statuseffect_shockEffect_immune_green
+    SpriteName: statuseffects_43
+  - Sprite: {fileID: 21300000, guid: 9b42be20c619dba42baaa9e6049ff26a, type: 2}
+    Tag: statuseffect_beamEffect_immune_green
+    SpriteName: statuseffects_44
+  - Sprite: {fileID: 21300000, guid: 20a014f7f95138b4abafc65da28aa96d, type: 2}
+    Tag: effect_wound_chance
+    SpriteName: woundEffects_0
+  - Sprite: {fileID: 21300000, guid: 0e64fde85bdde414a863dbdc59cad8f8, type: 2}
+    Tag: effect_scatter_angle
+    SpriteName: woundEffects_1
+  - Sprite: {fileID: 21300000, guid: 54db0cb95f9065742a85a2af447dc5db, type: 2}
+    Tag: effect_ranged_accuracy
+    SpriteName: woundEffects_2
+  - Sprite: {fileID: 21300000, guid: 22ff07dd7f2b32049b362fe4e9779c36, type: 2}
+    Tag: effect_melee_accuracy
+    SpriteName: woundEffects_3
+  - Sprite: {fileID: 21300000, guid: 457447e7588716a4e8da194d65e2c5a8, type: 2}
+    Tag: effect_throwback_immune
+    SpriteName: woundEffects_4
+  - Sprite: {fileID: 21300000, guid: 5ffce069c2544a74f8639baee9fa13c2, type: 2}
+    Tag: effect_firearm_range
+    SpriteName: woundEffects_5
+  - Sprite: {fileID: 21300000, guid: cd55bd8f95e4b2b4f8b93408a607c63d, type: 2}
+    Tag: effect_multi_hit
+    SpriteName: woundEffects_6
+  - Sprite: {fileID: 21300000, guid: 40f5921177d91a94897eb8f876427988, type: 2}
+    Tag: effect_added_projectile
+    SpriteName: woundEffects_7
+  - Sprite: {fileID: 21300000, guid: 9f90d544c33e42f4ebc74e2992ae851e, type: 2}
+    Tag: effect_los
+    SpriteName: woundEffects_8
+  - Sprite: {fileID: 21300000, guid: 95b2c76ed3c89f040b93ac2232d59026, type: 2}
+    Tag: effect_fov_angle
+    SpriteName: woundEffects_9
+  - Sprite: {fileID: 21300000, guid: 46254fe5de221e34a846449cd075d9d6, type: 2}
+    Tag: effect_spotted_radius
+    SpriteName: woundEffects_10
+  - Sprite: {fileID: 21300000, guid: 657b33370c24e2c4285093375178bfd8, type: 2}
+    Tag: effect_no_spotted_signal
+    SpriteName: woundEffects_11
+  - Sprite: {fileID: 21300000, guid: f8dd95095a512b641a4410213481e961, type: 2}
+    Tag: effect_items_weight
+    SpriteName: woundEffects_12
+  - Sprite: {fileID: 21300000, guid: 6f831d76a6d16cb4a8b91091a569d7fe, type: 2}
+    Tag: effect_wound_heal_chance
+    SpriteName: woundEffects_13
+  - Sprite: {fileID: 21300000, guid: 5de03659efc7a9a4b9034cd990f8f5fc, type: 2}
+    Tag: effect_bonus_vest_slot
+    SpriteName: woundEffects_14
+  - Sprite: {fileID: 21300000, guid: 58cfc373286ca2846a06c5b17ff11221, type: 2}
+    Tag: effect_regen_efficacy
+    SpriteName: woundEffects_15
+  - Sprite: {fileID: 21300000, guid: 3956e25b44e9ccf46af86a07b5fa8b73, type: 2}
+    Tag: effect_stealth_ap
+    SpriteName: woundEffects_16
+  - Sprite: {fileID: 21300000, guid: 6362d44fb2e365b479396aa763498fad, type: 2}
+    Tag: effect_walk_ap
+    SpriteName: woundEffects_17
+  - Sprite: {fileID: 21300000, guid: 68af436415f53b44480e1b1ff915f413, type: 2}
+    Tag: effect_run_ap
+    SpriteName: woundEffects_18
+  - Sprite: {fileID: 21300000, guid: 11386a2b199324943890d4657b358e67, type: 2}
+    Tag: effect_perk_exp_modifier
+    SpriteName: woundEffects_19
+  - Sprite: {fileID: 21300000, guid: 81722b5ace722394c8b7a8f91df488df, type: 2}
+    Tag: effect_perk_cooldown
+    SpriteName: woundEffects_20
+  - Sprite: {fileID: 21300000, guid: 313bc09c1a094ef40bd1b400da27670e, type: 2}
+    Tag: effect_crit_damage
+    SpriteName: woundEffects_21
+  - Sprite: {fileID: 21300000, guid: 051f7d30221240544aceee7e1bb27304, type: 2}
+    Tag: effect_mission_points
+    SpriteName: woundEffects_22
+  - Sprite: {fileID: 21300000, guid: da6da302391b6cb42aef1ad80f141636, type: 2}
+    Tag: effect_addiction_chance
+    SpriteName: woundEffects_23
+  - Sprite: {fileID: 21300000, guid: 2a293450cf6a5f0449ac9eac1d92bf7e, type: 2}
+    Tag: effect_melee_throw_range
+    SpriteName: woundEffects_24
+  - Sprite: {fileID: 21300000, guid: e79cb379796956d4da634bddbb9aac88, type: 2}
+    Tag: effect_pain_to_melee_dmg
+    SpriteName: woundEffects_25
+  - Sprite: {fileID: 21300000, guid: 17dd4f590a8bdd040b3e7e1a731ee0a1, type: 2}
+    Tag: effect_reload_duration
+    SpriteName: woundEffects_26
+  - Sprite: {fileID: 21300000, guid: 95ee887084932e74e8058315d9d616a5, type: 2}
+    Tag: effect_implant_cooldown
+    SpriteName: woundEffects_27
+  - Sprite: {fileID: 21300000, guid: 02fa6c560de74aa49b93c84013456e0e, type: 2}
+    Tag: effect_wound_chance_red
+    SpriteName: woundEffects_28
+  - Sprite: {fileID: 21300000, guid: 694fcadfc2ce6c148960aadfca24e38d, type: 2}
+    Tag: effect_scatter_angle_red
+    SpriteName: woundEffects_29
+  - Sprite: {fileID: 21300000, guid: f98828279c1c3ba4da655ff47fd7c1e5, type: 2}
+    Tag: effect_ranged_accuracy_red
+    SpriteName: woundEffects_30
+  - Sprite: {fileID: 21300000, guid: 9ffceb969b147ac4baea7ec9340fdb92, type: 2}
+    Tag: effect_melee_accuracy_red
+    SpriteName: woundEffects_31
+  - Sprite: {fileID: 21300000, guid: 2646d837030ac0246b2608ece7735d7c, type: 2}
+    Tag: effect_throwback_immune_red
+    SpriteName: woundEffects_32
+  - Sprite: {fileID: 21300000, guid: 4ff115820945c36458d25f5bb941b761, type: 2}
+    Tag: effect_firearm_range_red
+    SpriteName: woundEffects_33
+  - Sprite: {fileID: 21300000, guid: 9be7f08ea1f2a2540bdc157f45a7aadc, type: 2}
+    Tag: effect_multi_hit_red
+    SpriteName: woundEffects_34
+  - Sprite: {fileID: 21300000, guid: dc759ce73cf78394eab813d417a64a66, type: 2}
+    Tag: effect_added_projectile_red
+    SpriteName: woundEffects_35
+  - Sprite: {fileID: 21300000, guid: e5053376a19939a4b9486f6e90df4e9b, type: 2}
+    Tag: effect_los_red
+    SpriteName: woundEffects_36
+  - Sprite: {fileID: 21300000, guid: 1d88eb0a96f88964aa21f38551490a5a, type: 2}
+    Tag: effect_fov_angle_red
+    SpriteName: woundEffects_37
+  - Sprite: {fileID: 21300000, guid: 59d7d3997b652514f95a0f311033b844, type: 2}
+    Tag: effect_spotted_radius_red
+    SpriteName: woundEffects_38
+  - Sprite: {fileID: 21300000, guid: a696b7b828afbfa4ca534ef3f3fd1f7e, type: 2}
+    Tag: effect_no_spotted_signal_red
+    SpriteName: woundEffects_39
+  - Sprite: {fileID: 21300000, guid: a520912bcd043a145935ee5cf8e985df, type: 2}
+    Tag: effect_items_weight_red
+    SpriteName: woundEffects_40
+  - Sprite: {fileID: 21300000, guid: a06afa9929c1a924d840766b9107c53e, type: 2}
+    Tag: effect_wound_heal_chance_red
+    SpriteName: woundEffects_41
+  - Sprite: {fileID: 21300000, guid: 9730bc755a8915e4d9d7bed6d4da4530, type: 2}
+    Tag: effect_bonus_vest_slot_red
+    SpriteName: woundEffects_42
+  - Sprite: {fileID: 21300000, guid: fa9f5240cc61bc0479a865d8c5abd5f3, type: 2}
+    Tag: effect_regen_efficacy_red
+    SpriteName: woundEffects_43
+  - Sprite: {fileID: 21300000, guid: 340d2cb274751634eb45d05e505a04f0, type: 2}
+    Tag: effect_stealth_ap_red
+    SpriteName: woundEffects_44
+  - Sprite: {fileID: 21300000, guid: 9c2c852eeaa420440a0ed7deb0b366c6, type: 2}
+    Tag: effect_walk_ap_red
+    SpriteName: woundEffects_45
+  - Sprite: {fileID: 21300000, guid: 1a2b1728a144a5a478e38186bd21768b, type: 2}
+    Tag: effect_run_ap_red
+    SpriteName: woundEffects_46
+  - Sprite: {fileID: 21300000, guid: 78a38a1654a73d44eb58f43aa8f22a1a, type: 2}
+    Tag: effect_perk_exp_modifier_red
+    SpriteName: woundEffects_47
+  - Sprite: {fileID: 21300000, guid: d34f7eb493eed304795980ecac73636a, type: 2}
+    Tag: effect_perk_cooldown_red
+    SpriteName: woundEffects_48
+  - Sprite: {fileID: 21300000, guid: 82786b646fa9d3749ae7418821651641, type: 2}
+    Tag: effect_crit_damage_red
+    SpriteName: woundEffects_49
+  - Sprite: {fileID: 21300000, guid: 2fac6f94daf9239409b54e6eea970162, type: 2}
+    Tag: effect_mission_points_red
+    SpriteName: woundEffects_50
+  - Sprite: {fileID: 21300000, guid: ec2568a679966da428788697adff6426, type: 2}
+    Tag: effect_addiction_chance_red
+    SpriteName: woundEffects_51
+  - Sprite: {fileID: 21300000, guid: 3967251e88a57474d97fea75a1f503e1, type: 2}
+    Tag: effect_melee_throw_range_red
+    SpriteName: woundEffects_52
+  - Sprite: {fileID: 21300000, guid: bc5e3003fc0905a4f8014434eddef3f3, type: 2}
+    Tag: effect_pain_to_melee_dmg_red
+    SpriteName: woundEffects_53
+  - Sprite: {fileID: 21300000, guid: 6e1e05ff80244214b98840897b8bda11, type: 2}
+    Tag: effect_reload_duration_red
+    SpriteName: woundEffects_54
+  - Sprite: {fileID: 21300000, guid: 32bd36cdb540ac84d869f1ace098e5b0, type: 2}
+    Tag: effect_implant_cooldown_red
+    SpriteName: woundEffects_55
+  - Sprite: {fileID: 21300000, guid: f991c356fbfd919459714d57a7dce8b0, type: 2}
+    Tag: effect_wound_chance_green
+    SpriteName: woundEffects_56
+  - Sprite: {fileID: 21300000, guid: 0b4fae9423e9e20489791f2be0c1b421, type: 2}
+    Tag: effect_scatter_angle_green
+    SpriteName: woundEffects_57
+  - Sprite: {fileID: 21300000, guid: 75e76c5fc8b794542919a14e4f62a135, type: 2}
+    Tag: effect_ranged_accuracy_green
+    SpriteName: woundEffects_58
+  - Sprite: {fileID: 21300000, guid: e032dce6b45fb5c42a74ca2e1d61aa15, type: 2}
+    Tag: effect_melee_accuracy_green
+    SpriteName: woundEffects_59
+  - Sprite: {fileID: 21300000, guid: e6b8f5e78580acd45a331646a684a5aa, type: 2}
+    Tag: effect_throwback_immune_green
+    SpriteName: woundEffects_60
+  - Sprite: {fileID: 21300000, guid: 9a5831943e6fb4f4c8de28818bc0d6b8, type: 2}
+    Tag: effect_firearm_range_green
+    SpriteName: woundEffects_61
+  - Sprite: {fileID: 21300000, guid: a2abd377f384e5b418f89753b79a52b2, type: 2}
+    Tag: effect_multi_hit_green
+    SpriteName: woundEffects_62
+  - Sprite: {fileID: 21300000, guid: 83cc3b23b2486624e8ad213582020031, type: 2}
+    Tag: effect_added_projectile_green
+    SpriteName: woundEffects_63
+  - Sprite: {fileID: 21300000, guid: 26fb871e0b98a5e4290f7b5b8f7ffec1, type: 2}
+    Tag: effect_los_green
+    SpriteName: woundEffects_64
+  - Sprite: {fileID: 21300000, guid: 858ec8a885689e849a3d3f61075b1cfb, type: 2}
+    Tag: effect_fov_angle_green
+    SpriteName: woundEffects_65
+  - Sprite: {fileID: 21300000, guid: d21512dc349f62641afbbc7e00866ff2, type: 2}
+    Tag: effect_spotted_radius_green
+    SpriteName: woundEffects_66
+  - Sprite: {fileID: 21300000, guid: c8a8b1e884583064f86de6032a777aed, type: 2}
+    Tag: effect_no_spotted_signal_green
+    SpriteName: woundEffects_67
+  - Sprite: {fileID: 21300000, guid: 47ed6910494e1f440853a3fc3b9114e1, type: 2}
+    Tag: effect_items_weight_green
+    SpriteName: woundEffects_68
+  - Sprite: {fileID: 21300000, guid: ff923391d065a8e4a9fd703d2f074a41, type: 2}
+    Tag: effect_wound_heal_chance_green
+    SpriteName: woundEffects_69
+  - Sprite: {fileID: 21300000, guid: 1e4ccbd7c9d0f634fb765ee89abae968, type: 2}
+    Tag: effect_bonus_vest_slot_green
+    SpriteName: woundEffects_70
+  - Sprite: {fileID: 21300000, guid: 25b70e02c911c304d8674f72f10194f2, type: 2}
+    Tag: effect_regen_efficacy_green
+    SpriteName: woundEffects_71
+  - Sprite: {fileID: 21300000, guid: f14f17c6f73a89a49ae99bdd16e38344, type: 2}
+    Tag: effect_stealth_ap_green
+    SpriteName: woundEffects_72
+  - Sprite: {fileID: 21300000, guid: 9079d370063d8a541843d65ca551fdcb, type: 2}
+    Tag: effect_walk_ap_green
+    SpriteName: woundEffects_73
+  - Sprite: {fileID: 21300000, guid: 5abf8fb2638c3da4483ca0e45f88a2a1, type: 2}
+    Tag: effect_run_ap_green
+    SpriteName: woundEffects_74
+  - Sprite: {fileID: 21300000, guid: cfe3f10e52bd43d4b8a45347987da66e, type: 2}
+    Tag: effect_perk_exp_modifier_green
+    SpriteName: woundEffects_75
+  - Sprite: {fileID: 21300000, guid: 4cca5d3e4d0bb864f92bdfc220fcbac2, type: 2}
+    Tag: effect_perk_cooldown_green
+    SpriteName: woundEffects_76
+  - Sprite: {fileID: 21300000, guid: 9e257d5edeec3874da2717bb8ff613fe, type: 2}
+    Tag: effect_crit_damage_green
+    SpriteName: woundEffects_77
+  - Sprite: {fileID: 21300000, guid: fb11df93b75539a489c3a297166adc8f, type: 2}
+    Tag: effect_mission_points_green
+    SpriteName: woundEffects_78
+  - Sprite: {fileID: 21300000, guid: a03f5689caf577c45bff5e9041725a16, type: 2}
+    Tag: effect_addiction_chance_green
+    SpriteName: woundEffects_79
+  - Sprite: {fileID: 21300000, guid: 907f85126a7dc384ea58236bd46ec5e1, type: 2}
+    Tag: effect_melee_throw_range_green
+    SpriteName: woundEffects_80
+  - Sprite: {fileID: 21300000, guid: 7ebb3df3d0b195d4c989dc1dec31a2cf, type: 2}
+    Tag: effect_pain_to_melee_dmg_green
+    SpriteName: woundEffects_81
+  - Sprite: {fileID: 21300000, guid: 91872a50b0fcaff45b7361ddc523864e, type: 2}
+    Tag: effect_reload_duration_green
+    SpriteName: woundEffects_82
+  - Sprite: {fileID: 21300000, guid: 07975e330b439344ea88dc713d75964e, type: 2}
+    Tag: effect_implant_cooldown_green
+    SpriteName: woundEffects_83
+  - Sprite: {fileID: 21300000, guid: 85d20fbddc5ddcc4ba4bb46481d50c6d, type: 2}
+    Tag: effect_food
+    SpriteName: woundEffects_84
+  - Sprite: {fileID: 21300000, guid: c1f0502885962e341a1424993cbc313c, type: 2}
+    Tag: effect_dmg_dot
+    SpriteName: woundEffects_85
+  - Sprite: {fileID: 21300000, guid: c5fa0ca8006119c408b4e26b826dd441, type: 2}
+    Tag: effect_pain
+    SpriteName: woundEffects_86
+  - Sprite: {fileID: 21300000, guid: 1934fe0d6bf0d1945b8235aa261f7228, type: 2}
+    Tag: effect_income_dmg
+    SpriteName: woundEffects_87
+  - Sprite: {fileID: 21300000, guid: 3ff3ec28c88282e42892a000560d55ea, type: 2}
+    Tag: effect_income_critchance
+    SpriteName: woundEffects_88
+  - Sprite: {fileID: 21300000, guid: a7ae1971fb49f6e42914f160440f72ed, type: 2}
+    Tag: effect_no_run
+    SpriteName: woundEffects_89
+  - Sprite: {fileID: 21300000, guid: 14fb777a0b4e8224298e1f9676a2aeaa, type: 2}
+    Tag: effect_no_stealth
+    SpriteName: woundEffects_90
+  - Sprite: {fileID: 21300000, guid: 8c61fe94ea5f86941864730eac7325e5, type: 2}
+    Tag: effect_vomit
+    SpriteName: woundEffects_91
+  - Sprite: {fileID: 21300000, guid: d71b5109c2d211c4c9cd1855e4ff647f, type: 2}
+    Tag: effect_death
+    SpriteName: woundEffects_92
+  - Sprite: {fileID: 21300000, guid: fa1e49abda2de144b92d7d417fd375ab, type: 2}
+    Tag: effect_no_health_regen
+    SpriteName: woundEffects_93
+  - Sprite: {fileID: 21300000, guid: 181790a45b7507e498dde85f212f4ec4, type: 2}
+    Tag: effect_dodge
+    SpriteName: woundEffects_94
+  - Sprite: {fileID: 21300000, guid: 2164bef24f8813942935c281f3ffb607, type: 2}
+    Tag: effect_critchance
+    SpriteName: woundEffects_95
+  - Sprite: {fileID: 21300000, guid: 8f680ffd67443644fb8453a434ca6f98, type: 2}
+    Tag: effect_melee_dmg
+    SpriteName: woundEffects_96
+  - Sprite: {fileID: 21300000, guid: 75d7d05515362324fb401eea84c6c6d3, type: 2}
+    Tag: effect_calories
+    SpriteName: woundEffects_97
+  - Sprite: {fileID: 21300000, guid: f7f7165918a2e164dbc05851b961e31c, type: 2}
+    Tag: effect_hallucinations
+    SpriteName: woundEffects_98
+  - Sprite: {fileID: 21300000, guid: 7e93d0dd87939784fa73d26c32d1a8ee, type: 2}
+    Tag: effect_qmorphos
+    SpriteName: woundEffects_99
+  - Sprite: {fileID: 21300000, guid: 38b371321c207664f86b0320ada5a508, type: 2}
+    Tag: effect_frozen
+    SpriteName: woundEffects_100
+  - Sprite: {fileID: 21300000, guid: 4bf2968a57b06de4398b775ded863de4, type: 2}
+    Tag: effect_shock
+    SpriteName: woundEffects_101
+  - Sprite: {fileID: 21300000, guid: 2742b712d357a3d48ab2499c62c37df7, type: 2}
+    Tag: effect_no_arm
+    SpriteName: woundEffects_102
+  - Sprite: {fileID: 21300000, guid: 3062f3e99e5c24a449c49f03eb9e9906, type: 2}
+    Tag: effect_health
+    SpriteName: woundEffects_103
+  - Sprite: {fileID: 21300000, guid: d10d4b701e2cbd4418b65511af3ae097, type: 2}
+    Tag: effect_no_food
+    SpriteName: woundEffects_104
+  - Sprite: {fileID: 21300000, guid: f2c895a8487580a4aa9f3d8d115c6ea8, type: 2}
+    Tag:
+    SpriteName: woundEffects_105
+  - Sprite: {fileID: 21300000, guid: fecb9457311abad47a64cbc7f5bf5b5d, type: 2}
+    Tag:
+    SpriteName: woundEffects_106
+  - Sprite: {fileID: 21300000, guid: 70e7dfa3b8ef30e42b59c5287e5d7b8f, type: 2}
+    Tag:
+    SpriteName: woundEffects_107
+  - Sprite: {fileID: 21300000, guid: 2084ca00fef5a31418c1eb18dc4640e7, type: 2}
+    Tag:
+    SpriteName: woundEffects_108
+  - Sprite: {fileID: 21300000, guid: 4b9ef9e9bb01d684d845ab88a9841a42, type: 2}
+    Tag:
+    SpriteName: woundEffects_109
+  - Sprite: {fileID: 21300000, guid: 36f635ac4362adc41a0e7493fd6cfbe8, type: 2}
+    Tag:
+    SpriteName: woundEffects_110
+  - Sprite: {fileID: 21300000, guid: 40211e443ce74a9438b897b035b7cdea, type: 2}
+    Tag:
+    SpriteName: woundEffects_111
+  - Sprite: {fileID: 21300000, guid: 40a2e4d3ed3cd3e42a7a9d3e89e9e1bc, type: 2}
+    Tag: effect_food_red
+    SpriteName: woundEffects_112
+  - Sprite: {fileID: 21300000, guid: 52619b560ccb639489ea3b3f5e614c9d, type: 2}
+    Tag: effect_dmg_dot_red
+    SpriteName: woundEffects_113
+  - Sprite: {fileID: 21300000, guid: 6c9d832ef324ec34fb3f41ac3f6eb1d1, type: 2}
+    Tag: effect_pain_red
+    SpriteName: woundEffects_114
+  - Sprite: {fileID: 21300000, guid: 5ab871b0fefa27f41bbadfff16cb2417, type: 2}
+    Tag: effect_income_dmg_red
+    SpriteName: woundEffects_115
+  - Sprite: {fileID: 21300000, guid: 048e432fd4631444ebef3108e15c915e, type: 2}
+    Tag: effect_income_critchance_red
+    SpriteName: woundEffects_116
+  - Sprite: {fileID: 21300000, guid: ada72d547c1325d47b15764d32e72ec6, type: 2}
+    Tag: effect_no_run_red
+    SpriteName: woundEffects_117
+  - Sprite: {fileID: 21300000, guid: ecf2c589ee94a774cb074e2f9d0ad30c, type: 2}
+    Tag: effect_no_stealth_red
+    SpriteName: woundEffects_118
+  - Sprite: {fileID: 21300000, guid: ba9ad8048b1d79a43896c73c80ce0828, type: 2}
+    Tag: effect_vomit_red
+    SpriteName: woundEffects_119
+  - Sprite: {fileID: 21300000, guid: 6bcf382be41a7ab40a16bb7db6af9ef1, type: 2}
+    Tag: effect_death_red
+    SpriteName: woundEffects_120
+  - Sprite: {fileID: 21300000, guid: a64063d34663dd74c8d786b29961ae08, type: 2}
+    Tag: effect_no_health_regen_red
+    SpriteName: woundEffects_121
+  - Sprite: {fileID: 21300000, guid: dddd2d7a2942e5a4286940d69dd4a440, type: 2}
+    Tag: effect_dodge_red
+    SpriteName: woundEffects_122
+  - Sprite: {fileID: 21300000, guid: 4532ee44c864ccd4eb645541af1de23c, type: 2}
+    Tag: effect_critchance_red
+    SpriteName: woundEffects_123
+  - Sprite: {fileID: 21300000, guid: e970c2c1829ddb74a87a136bc7e3166f, type: 2}
+    Tag: effect_melee_dmg_red
+    SpriteName: woundEffects_124
+  - Sprite: {fileID: 21300000, guid: 5dbf577896ce2cb498abdebd6fe01e6c, type: 2}
+    Tag: effect_calories_red
+    SpriteName: woundEffects_125
+  - Sprite: {fileID: 21300000, guid: f172bceaa4d08574482498dec4757792, type: 2}
+    Tag: effect_hallucinations_red
+    SpriteName: woundEffects_126
+  - Sprite: {fileID: 21300000, guid: 13b9ee542bb8e4d4290ba8c2ea1b6596, type: 2}
+    Tag: effect_qmorphos_red
+    SpriteName: woundEffects_127
+  - Sprite: {fileID: 21300000, guid: d544fdfbb0e13ff458310b147cce31fc, type: 2}
+    Tag: effect_frozen_red
+    SpriteName: woundEffects_128
+  - Sprite: {fileID: 21300000, guid: 2035818bde72f684daf23bf1e0b6e5f4, type: 2}
+    Tag: effect_shock_red
+    SpriteName: woundEffects_129
+  - Sprite: {fileID: 21300000, guid: 649a6498d4ab5e34aa95b01f3cba7ea8, type: 2}
+    Tag: effect_no_arm_red
+    SpriteName: woundEffects_130
+  - Sprite: {fileID: 21300000, guid: 3068b92c1e1647a48b3758af1b385831, type: 2}
+    Tag: effect_health_red
+    SpriteName: woundEffects_131
+  - Sprite: {fileID: 21300000, guid: e0185d665a94604428b0d5de3bc306b0, type: 2}
+    Tag: effect_no_food_red
+    SpriteName: woundEffects_132
+  - Sprite: {fileID: 21300000, guid: 4e689a2c090aaa744b739602190e5dd0, type: 2}
+    Tag:
+    SpriteName: woundEffects_133
+  - Sprite: {fileID: 21300000, guid: be5a7e0dc37d90d48a4a21b44762ddcc, type: 2}
+    Tag:
+    SpriteName: woundEffects_134
+  - Sprite: {fileID: 21300000, guid: 3fa15e041aa2db34d9484570b600e3ed, type: 2}
+    Tag:
+    SpriteName: woundEffects_135
+  - Sprite: {fileID: 21300000, guid: 6854711eb475d994aa3d73fa21648bec, type: 2}
+    Tag:
+    SpriteName: woundEffects_136
+  - Sprite: {fileID: 21300000, guid: b94d2a4dd92ab034cb4b6f63eace5faf, type: 2}
+    Tag:
+    SpriteName: woundEffects_137
+  - Sprite: {fileID: 21300000, guid: ac9eb68536a831c4ba9844b27574a9d9, type: 2}
+    Tag:
+    SpriteName: woundEffects_138
+  - Sprite: {fileID: 21300000, guid: 94b60c68182095842b623ab8c4fb6c36, type: 2}
+    Tag:
+    SpriteName: woundEffects_139
+  - Sprite: {fileID: 21300000, guid: 333094bdddd56a144b742a054ccf9766, type: 2}
+    Tag: effect_food_green
+    SpriteName: woundEffects_140
+  - Sprite: {fileID: 21300000, guid: ef97844adf1d7b6429359dc640aac00f, type: 2}
+    Tag: effect_dmg_dot_green
+    SpriteName: woundEffects_141
+  - Sprite: {fileID: 21300000, guid: de8c3856642b93444992068af435b6b2, type: 2}
+    Tag: effect_pain_green
+    SpriteName: woundEffects_142
+  - Sprite: {fileID: 21300000, guid: 58254201c28b0ba4099fe4973fdeb83e, type: 2}
+    Tag: effect_income_dmg_green
+    SpriteName: woundEffects_143
+  - Sprite: {fileID: 21300000, guid: 8fdcb0379b2386843aeab84aed561128, type: 2}
+    Tag: effect_income_critchance_green
+    SpriteName: woundEffects_144
+  - Sprite: {fileID: 21300000, guid: c4878b647349cc740b4ccfb1e450e416, type: 2}
+    Tag: effect_no_run_green
+    SpriteName: woundEffects_145
+  - Sprite: {fileID: 21300000, guid: 2937aff45709e8a4b8b06285db3357d3, type: 2}
+    Tag: effect_no_stealth_green
+    SpriteName: woundEffects_146
+  - Sprite: {fileID: 21300000, guid: 2f3a903276dd9ce43a77e71d3424cc3f, type: 2}
+    Tag: effect_vomit_green
+    SpriteName: woundEffects_147
+  - Sprite: {fileID: 21300000, guid: 8a50f6e0f1b3e944dbedf4c2ae9c0568, type: 2}
+    Tag: effect_death_green
+    SpriteName: woundEffects_148
+  - Sprite: {fileID: 21300000, guid: ad2abfc6375fe8e4e961d397675f1436, type: 2}
+    Tag: effect_no_health_regen_green
+    SpriteName: woundEffects_149
+  - Sprite: {fileID: 21300000, guid: b73ece2a6ed66e548ab2f4e2ddfdf5d9, type: 2}
+    Tag: effect_dodge_green
+    SpriteName: woundEffects_150
+  - Sprite: {fileID: 21300000, guid: d2cdf1c2140b61543835911a37723905, type: 2}
+    Tag: effect_critchance_green
+    SpriteName: woundEffects_151
+  - Sprite: {fileID: 21300000, guid: f34ef52b84636654b8038e44da854151, type: 2}
+    Tag: effect_melee_dmg_green
+    SpriteName: woundEffects_152
+  - Sprite: {fileID: 21300000, guid: 2c09fe0e9521f7042aa8b475073eae88, type: 2}
+    Tag: effect_calories_green
+    SpriteName: woundEffects_153
+  - Sprite: {fileID: 21300000, guid: 8447bb10cf403f9418a3ef4bfbcfb88d, type: 2}
+    Tag: effect_hallucinations_green
+    SpriteName: woundEffects_154
+  - Sprite: {fileID: 21300000, guid: 8508cc5310a87b84d9b4dfaee64e9670, type: 2}
+    Tag: effect_qmorphos_green
+    SpriteName: woundEffects_155
+  - Sprite: {fileID: 21300000, guid: 501c1053b4be7ad43b123d46a7a66e3e, type: 2}
+    Tag: effect_frozen_green
+    SpriteName: woundEffects_156
+  - Sprite: {fileID: 21300000, guid: e0a4839c37c7e784eacff9892efd7dfa, type: 2}
+    Tag: effect_shock_green
+    SpriteName: woundEffects_157
+  - Sprite: {fileID: 21300000, guid: d0a2f85900cfb124591ece0e4c1a7e8c, type: 2}
+    Tag: effect_no_arm_green
+    SpriteName: woundEffects_158
+  - Sprite: {fileID: 21300000, guid: d7c84623149ea204285d507cffa1b45f, type: 2}
+    Tag: effect_health_green
+    SpriteName: woundEffects_159
+  - Sprite: {fileID: 21300000, guid: 9762bda8df78c4c418787fb4385ce16f, type: 2}
+    Tag: effect_no_food_green
+    SpriteName: woundEffects_160
+  - Sprite: {fileID: 21300000, guid: b08dbb081de337c46872d61032a402c2, type: 2}
+    Tag:
+    SpriteName: woundEffects_161
+  - Sprite: {fileID: 21300000, guid: 1e8dcb22cdfe63944bacc33beaa2c6a2, type: 2}
+    Tag:
+    SpriteName: woundEffects_162
+  - Sprite: {fileID: 21300000, guid: 90d1651f04c362c4db84411fca19ac8f, type: 2}
+    Tag:
+    SpriteName: woundEffects_163
+  - Sprite: {fileID: 21300000, guid: 42243059bc298164d9d29f4eaf401bf3, type: 2}
+    Tag:
+    SpriteName: woundEffects_164
+  - Sprite: {fileID: 21300000, guid: 7445abba324422b448226ab16f3d6d11, type: 2}
+    Tag:
+    SpriteName: woundEffects_165
+  - Sprite: {fileID: 21300000, guid: 02c1c919b0ec2ea4081f6a3138fe6586, type: 2}
+    Tag:
+    SpriteName: woundEffects_166
+  - Sprite: {fileID: 21300000, guid: e1aa3a6af351c5842b31d96002ac2826, type: 2}
+    Tag:
+    SpriteName: woundEffects_167
+  - Sprite: {fileID: 21300000, guid: cf853bf7e6903ca4db734bce327bcf9a, type: 2}
+    Tag: common_datadisk
+    SpriteName: common_white_icons_0
+  - Sprite: {fileID: 21300000, guid: 2343112234bd59a438a926c2d0a56e39, type: 2}
+    Tag:
+    SpriteName: common_white_icons_1
+  - Sprite: {fileID: 21300000, guid: f0bcb4d06618b5a499cb2305e02ee484, type: 2}
+    Tag: common_inventory_size
+    SpriteName: common_white_icons_2
+  - Sprite: {fileID: 21300000, guid: a0956eaabd114d5439f74d5b1dbd4c92, type: 2}
+    Tag:
+    SpriteName: common_white_icons_3
+  - Sprite: {fileID: 21300000, guid: abe32add4f3d68443a0b44ec1eee1498, type: 2}
+    Tag:
+    SpriteName: common_white_icons_4
+  - Sprite: {fileID: 21300000, guid: cd9a3c7af0422904e982e1262a959a26, type: 2}
+    Tag: common_usages
+    SpriteName: common_white_icons_5
+  - Sprite: {fileID: 21300000, guid: 3508e335a60e2d649b91d0ed12d67577, type: 2}
+    Tag:
+    SpriteName: common_white_icons_6
+  - Sprite: {fileID: 21300000, guid: 479be99331bdbe24bb2a696565876346, type: 2}
+    Tag:
+    SpriteName: common_white_icons_7
+  - Sprite: {fileID: 21300000, guid: 554f8d9804b3c6a488c4fa07202b8513, type: 2}
+    Tag:
+    SpriteName: common_white_icons_8
+  - Sprite: {fileID: 21300000, guid: ad447100efadd094d8582a84a5ab9137, type: 2}
+    Tag: common_capacity
+    SpriteName: common_white_icons_9
+  - Sprite: {fileID: 21300000, guid: c8b94857e3a660844b5cc9a809c61981, type: 2}
+    Tag: common_time
+    SpriteName: common_white_icons_10
+  - Sprite: {fileID: 21300000, guid: 1cb977b9b9ca537459e127974bab18b2, type: 2}
+    Tag: common_time_with_plus
+    SpriteName: common_white_icons_11
+  - Sprite: {fileID: 21300000, guid: 97a904ae654954943810b0b30954def3, type: 2}
+    Tag: common_time_round
+    SpriteName: common_white_icons_12
+  - Sprite: {fileID: 21300000, guid: a3df58b8445fe7c41baea2ae29170078, type: 2}
+    Tag: common_weight
+    SpriteName: common_white_icons_13
+  - Sprite: {fileID: 21300000, guid: 1591f7dec295d844d8b67ec794a7e0d6, type: 2}
+    Tag: common_weight_mod
+    SpriteName: common_white_icons_14
+  - Sprite: {fileID: 21300000, guid: 9e13821360afa134fa039cf351a23358, type: 2}
+    Tag: common_condition
+    SpriteName: common_white_icons_15
+  - Sprite: {fileID: 21300000, guid: 3f1827bf05967fe4f927365de5d55bd8, type: 2}
+    Tag: common_shield
+    SpriteName: common_white_icons_16
+  - Sprite: {fileID: 21300000, guid: 82292487c9224b345bf26a4ad41dfefd, type: 2}
+    Tag: common_health
+    SpriteName: common_white_icons_17
+  - Sprite: {fileID: 21300000, guid: e4b6d4efd1f8b224b813388faa142a7a, type: 2}
+    Tag: common_health_regen
+    SpriteName: common_white_icons_18
+  - Sprite: {fileID: 21300000, guid: 06549dcae78e39d4682a2db532d74594, type: 2}
+    Tag: common_plus
+    SpriteName: common_white_icons_19
+  - Sprite: {fileID: 21300000, guid: f2b703ccb539e6744b6a2329b16ffe65, type: 2}
+    Tag:
+    SpriteName: common_white_icons_20
+  - Sprite: {fileID: 21300000, guid: 52f1c508c8c92e94e85a870873709720, type: 2}
+    Tag:
+    SpriteName: common_white_icons_21
+  - Sprite: {fileID: 21300000, guid: 422f18ff5d8c6af47ac6cbd6f590045c, type: 2}
+    Tag:
+    SpriteName: common_white_icons_22
+  - Sprite: {fileID: 21300000, guid: e0f91abdcc853584389bf7c764be0bb8, type: 2}
+    Tag:
+    SpriteName: common_white_icons_23
+  - Sprite: {fileID: 21300000, guid: efc84bedde02be748bc444bca3f08a07, type: 2}
+    Tag: common_reputation
+    SpriteName: common_white_icons_24
+  - Sprite: {fileID: 21300000, guid: fe4032f16c507e14e8a003432c2cd8ec, type: 2}
+    Tag:
+    SpriteName: common_white_icons_25
+  - Sprite: {fileID: 21300000, guid: 6c150c3fb66e4774a8ca8fe4f381ab25, type: 2}
+    Tag:
+    SpriteName: common_white_icons_26
+  - Sprite: {fileID: 21300000, guid: 5a225215154942247b441eb249c03c13, type: 2}
+    Tag:
+    SpriteName: common_white_icons_27
+  - Sprite: {fileID: 21300000, guid: 102fd028a9085f345b0253f6bd7b7736, type: 2}
+    Tag: common_location
+    SpriteName: common_white_icons_28
+  - Sprite: {fileID: 21300000, guid: c6d1f4a2c66d3514e98da90d85b96e8e, type: 2}
+    Tag:
+    SpriteName: common_white_icons_29
+  - Sprite: {fileID: 21300000, guid: c887444da0e5c174fa05ec6707bdb336, type: 2}
+    Tag: common_distance
+    SpriteName: common_white_icons_30
+  - Sprite: {fileID: 21300000, guid: 7e7a4eed62270e64187852bc5e380446, type: 2}
+    Tag: common_throwback
+    SpriteName: common_white_icons_31
+  - Sprite: {fileID: 21300000, guid: e5694f18719c4ce4798303731e7ead56, type: 2}
+    Tag: common_scatterangle
+    SpriteName: common_white_icons_32
+  - Sprite: {fileID: 21300000, guid: 1ffb6c09a0dec4f4e83c57dfe2284f72, type: 2}
+    Tag:
+    SpriteName: common_white_icons_33
+  - Sprite: {fileID: 21300000, guid: 5fe6e39ed32a59948b0383788ad9bf58, type: 2}
+    Tag: common_damage_melee
+    SpriteName: common_white_icons_34
+  - Sprite: {fileID: 21300000, guid: fe97188b14c77e74eaee01a10e73ac91, type: 2}
+    Tag: common_accuracy_melee
+    SpriteName: common_white_icons_35
+  - Sprite: {fileID: 21300000, guid: 636fb183197564047a951cc831953f66, type: 2}
+    Tag: common_damage
+    SpriteName: common_white_icons_36
+  - Sprite: {fileID: 21300000, guid: 6acb2c0027026504b989c11b5593f8ee, type: 2}
+    Tag:
+    SpriteName: common_white_icons_37
+  - Sprite: {fileID: 21300000, guid: 80f803149effbd345b4b1cb379faa269, type: 2}
+    Tag: common_accuracy
+    SpriteName: common_white_icons_38
+  - Sprite: {fileID: 21300000, guid: dd4cf32b41f8d04459b96700b61455ee, type: 2}
+    Tag: common_pain
+    SpriteName: common_white_icons_39
+  - Sprite: {fileID: 21300000, guid: c0c12f407785d3248951a870859e1546, type: 2}
+    Tag: common_technology
+    SpriteName: common_white_icons_40
+  - Sprite: {fileID: 21300000, guid: 633cbaf5e21ae9042bdbb786005ab533, type: 2}
+    Tag:
+    SpriteName: common_white_icons_41
+  - Sprite: {fileID: 21300000, guid: a6bbc213e30a404468b7c21e3353925d, type: 2}
+    Tag: common_power
+    SpriteName: common_white_icons_42
+  - Sprite: {fileID: 21300000, guid: 8cf9c6cb7e881f44583e0b75c4c2fa4b, type: 2}
+    Tag:
+    SpriteName: common_white_icons_43
+  - Sprite: {fileID: 21300000, guid: fcb7adb0a7411f346a54ab174efe7b76, type: 2}
+    Tag: common_crown
+    SpriteName: common_white_icons_44
+  - Sprite: {fileID: 21300000, guid: bfbb39f53692b354ea2c4bf9a98c121a, type: 2}
+    Tag:
+    SpriteName: common_white_icons_45
+  - Sprite: {fileID: 21300000, guid: d23fb8b59ad2f5c43bfe5b94b0d78c35, type: 2}
+    Tag: common_vision
+    SpriteName: common_white_icons_46
+  - Sprite: {fileID: 21300000, guid: 552126c725a6afe4d881b99da2ad5699, type: 2}
+    Tag:
+    SpriteName: common_white_icons_47
+  - Sprite: {fileID: 21300000, guid: 51f691f6fef53f64a80a80e71e5db3d0, type: 2}
+    Tag:
+    SpriteName: common_white_icons_48
+  - Sprite: {fileID: 21300000, guid: 950fce8eeb52ee146817591aaba950a8, type: 2}
+    Tag: common_pact_gift
+    SpriteName: common_white_icons_49
+  - Sprite: {fileID: 21300000, guid: b910e522b29aaac43a654bfcea618bfb, type: 2}
+    Tag: common_firerate
+    SpriteName: common_white_icons_50
+  - Sprite: {fileID: 21300000, guid: 77a6d9d992ae2ee4aaf0f40cdaccf6f4, type: 2}
+    Tag: common_strikerate
+    SpriteName: common_white_icons_51
+  - Sprite: {fileID: 21300000, guid: 16b1b309ecca1d049b096cb2844213e2, type: 2}
+    Tag:
+    SpriteName: common_white_icons_52
+  - Sprite: {fileID: 21300000, guid: fdbc6cd92678fdb448730d27ecbff4f6, type: 2}
+    Tag:
+    SpriteName: common_white_icons_53
+  - Sprite: {fileID: 21300000, guid: affee816729c7704a87a304235f43641, type: 2}
+    Tag: common_dodge
+    SpriteName: common_white_icons_54
+  - Sprite: {fileID: 21300000, guid: bdc32149f3b90234dbb3b7a957b4297c, type: 2}
+    Tag: common_flag
+    SpriteName: common_white_icons_55
+  - Sprite: {fileID: 21300000, guid: 100dc18c5e69ff0418b9f656e9a103da, type: 2}
+    Tag: common_food
+    SpriteName: common_white_icons_56
+  - Sprite: {fileID: 21300000, guid: 668b8fbbaae15134da5178bc30d58652, type: 2}
+    Tag: common_pills
+    SpriteName: common_white_icons_57
+  - Sprite: {fileID: 21300000, guid: 88d00d8038146d646b5e8289f38880fa, type: 2}
+    Tag:
+    SpriteName: common_white_icons_58
+  - Sprite: {fileID: 21300000, guid: 3c61d8dcd278a1b4c8ab6f994b4b2bca, type: 2}
+    Tag:
+    SpriteName: common_white_icons_59
+  - Sprite: {fileID: 21300000, guid: 9a44b60aecfd13a4b9cf3a0d6de8ff57, type: 2}
+    Tag: common_qmorphos
+    SpriteName: common_white_icons_60
+  - Sprite: {fileID: 21300000, guid: 5ab915264a332994e8b2184185575119, type: 2}
+    Tag: common_pact
+    SpriteName: common_white_icons_61
+  - Sprite: {fileID: 21300000, guid: 42ddfadbe7e9e804ca4110671528f88c, type: 2}
+    Tag: common_gain_exp
+    SpriteName: common_white_icons_62
+  - Sprite: {fileID: 21300000, guid: 107e8df75b29b9043bfeddd42bcc9632, type: 2}
+    Tag:
+    SpriteName: common_white_icons_63
+  - Sprite: {fileID: 21300000, guid: 8a018fe585abb114ebb4e973e938e824, type: 2}
+    Tag: common_action_points
+    SpriteName: common_white_icons_64
+  - Sprite: {fileID: 21300000, guid: a79dc8e86ae792c4abf2a13bab725121, type: 2}
+    Tag:
+    SpriteName: common_white_icons_65
+  - Sprite: {fileID: 21300000, guid: 06294198e2e7720408d1063406e30271, type: 2}
+    Tag:
+    SpriteName: common_white_icons_66
+  - Sprite: {fileID: 21300000, guid: f3ffadef473cdc34ab66d4c3280b3e28, type: 2}
+    Tag: common_dna
+    SpriteName: common_white_icons_67
+  - Sprite: {fileID: 21300000, guid: 347d4f245bbec7949b5665d890fc123b, type: 2}
+    Tag: common_bandage
+    SpriteName: common_white_icons_68
+  - Sprite: {fileID: 21300000, guid: b6c2e635296904e4fb858ec322f4c246, type: 2}
+    Tag: common_throwrange
+    SpriteName: common_white_icons_69
+  - Sprite: {fileID: 21300000, guid: a58af72171c0ce74183959fce7f1d38c, type: 2}
+    Tag: common_critchance
+    SpriteName: common_white_icons_70
+  - Sprite: {fileID: 21300000, guid: bc389ef627ad3cf4aac0b1dcfb989cd9, type: 2}
+    Tag: common_critdamage
+    SpriteName: common_white_icons_71
+  - Sprite: {fileID: 21300000, guid: 463fa023b1f362342be46793ba465dbb, type: 2}
+    Tag: common_ammo_consumption
+    SpriteName: common_white_icons_72
+  - Sprite: {fileID: 21300000, guid: 549cd6bf069971d49b93640aad16ff60, type: 2}
+    Tag: common_fragments
+    SpriteName: common_white_icons_73
+  - Sprite: {fileID: 21300000, guid: 5877187dd1f99e14395b821573b7dc35, type: 2}
+    Tag: common_fire
+    SpriteName: common_white_icons_74
+  - Sprite: {fileID: 21300000, guid: 6dad29a035a242444a18bb328ad56da5, type: 2}
+    Tag: common_radius
+    SpriteName: common_white_icons_75
+  - Sprite: {fileID: 21300000, guid: a6a675aeafd65ad41829ec0cda6cb451, type: 2}
+    Tag: common_stun
+    SpriteName: common_white_icons_76
+  - Sprite: {fileID: 21300000, guid: dd30f778f0ef21b44a90571b4c07c040, type: 2}
+    Tag: common_item_class
+    SpriteName: common_white_icons_77
+  - Sprite: {fileID: 21300000, guid: 33fbef059d503e24cba703f5cbcc4b6c, type: 2}
+    Tag: common_item_subclass
+    SpriteName: common_white_icons_78
+  - Sprite: {fileID: 21300000, guid: b054665eca8678541a162ed1abc67a7c, type: 2}
+    Tag: common_techlevel
+    SpriteName: common_white_icons_79
+  - Sprite: {fileID: 21300000, guid: f0dde23082830424fa6a2fb53bee849d, type: 2}
+    Tag: common_items
+    SpriteName: common_white_icons_80
+  - Sprite: {fileID: 21300000, guid: 299ee1955fa94504a88d6340c894a7c5, type: 2}
+    Tag:
+    SpriteName: common_white_icons_81
+  - Sprite: {fileID: 21300000, guid: e0c2462a763882242a4b70eb7003a967, type: 2}
+    Tag:
+    SpriteName: common_white_icons_82
+  - Sprite: {fileID: 21300000, guid: 944496efd35e06e4f950affa89f29cc8, type: 2}
+    Tag:
+    SpriteName: common_white_icons_83
+  - Sprite: {fileID: 21300000, guid: cc96cb2fadfd2424b8f983d11831447e, type: 2}
+    Tag:
+    SpriteName: common_white_icons_84
+  - Sprite: {fileID: 21300000, guid: b0e979f0a339f7d458d7e3526f7eb10c, type: 2}
+    Tag:
+    SpriteName: common_white_icons_85
+  - Sprite: {fileID: 21300000, guid: 4f45d2b6faa39144fa55fc3537b30dac, type: 2}
+    Tag:
+    SpriteName: common_white_icons_86
+  - Sprite: {fileID: 21300000, guid: ad2b7bab2c1794f40b408b4357f32e37, type: 2}
+    Tag:
+    SpriteName: common_white_icons_87
+  - Sprite: {fileID: 21300000, guid: b9586877d4a87fb4eae9cb55f80c26a2, type: 2}
+    Tag:
+    SpriteName: common_white_icons_88
+  - Sprite: {fileID: 21300000, guid: 5701da84fe8ee934b979f0baae8a0c79, type: 2}
+    Tag:
+    SpriteName: common_white_icons_89
+  - Sprite: {fileID: 21300000, guid: 9b6020bb82bbcd34f97151ecad9e17fb, type: 2}
+    Tag: common_time_red
+    SpriteName: common_red_icons_0
+  - Sprite: {fileID: 21300000, guid: deb994229dab1684e98a204d1be85c91, type: 2}
+    Tag: common_health_regen_red
+    SpriteName: common_red_icons_1
+  - Sprite: {fileID: 21300000, guid: 5f8a16bff430f884ab6ded272838016e, type: 2}
+    Tag: common_qmorphos_red
+    SpriteName: common_red_icons_2
+  - Sprite: {fileID: 21300000, guid: 9bff597a1a350174192aef46a89f72dc, type: 2}
+    Tag: common_pain_red
+    SpriteName: common_red_icons_3
+  - Sprite: {fileID: 21300000, guid: 9294e182b32901d4cb1e880fe5de0403, type: 2}
+    Tag: common_pact_disabled
+    SpriteName: common_red_icons_4
+  - Sprite: {fileID: 21300000, guid: 669cbbe7506e6d843af14cfc1724f41d, type: 2}
+    Tag: common_minus
+    SpriteName: common_red_icons_5
+  - Sprite: {fileID: 21300000, guid: d74fdfd2f172297459c283a559785468, type: 2}
+    Tag: common_food_red
+    SpriteName: common_red_icons_6
+  - Sprite: {fileID: 21300000, guid: 0c4e42ad9b8096c4984c2a73b06ad5c2, type: 2}
+    Tag: common_pact_curse
+    SpriteName: common_red_icons_7
+  - Sprite: {fileID: 21300000, guid: 5a332af2d64ea28429a74aed6f39d730, type: 2}
+    Tag: common_datadisk_red
+    SpriteName: common_red_icons_8
+  - Sprite: {fileID: 21300000, guid: 8c4f84f0255f03047baee73bb0a0b1af, type: 2}
+    Tag: common_shield_red
+    SpriteName: common_red_icons_9
+  - Sprite: {fileID: 21300000, guid: f82396b65294c91429064ee2e4c20221, type: 2}
+    Tag: common_accuracy_red
+    SpriteName: common_red_icons_10
+  - Sprite: {fileID: 21300000, guid: dffc27d4ba311dd4cb299e331d81f274, type: 2}
+    Tag: common_distance_red
+    SpriteName: common_red_icons_11
+  - Sprite: {fileID: 21300000, guid: febcb22d7905d00419db862b3b83ba0f, type: 2}
+    Tag: common_scatterangle_red
+    SpriteName: common_red_icons_12
+  - Sprite: {fileID: 21300000, guid: 0b8287359245ceb4a963cca62506382a, type: 2}
+    Tag: common_critchance_red
+    SpriteName: common_red_icons_13
+  - Sprite: {fileID: 21300000, guid: 2b56daf72d6c673419fe445668fdfd03, type: 2}
+    Tag: common_damage_red
+    SpriteName: common_red_icons_14
+  - Sprite: {fileID: 21300000, guid: e2b76df20e4e0f04d875e0ea6b8d1118, type: 2}
+    Tag: common_action_points_red
+    SpriteName: common_red_icons_15
+  - Sprite: {fileID: 21300000, guid: e346d7d145117474b8657f7c8b2dd032, type: 2}
+    Tag: common_damage_melee_red
+    SpriteName: common_red_icons_16
+  - Sprite: {fileID: 21300000, guid: 2228e984da7ef6945becd66d986a8fe2, type: 2}
+    Tag: common_health_red
+    SpriteName: common_red_icons_17
+  - Sprite: {fileID: 21300000, guid: 65ec32bc2a5d9b84d9b91ff0330ce68d, type: 2}
+    Tag: common_aggro_red
+    SpriteName: common_red_icons_18
+  - Sprite: {fileID: 21300000, guid: 815fba5ca62747a438e026f4a4fb1685, type: 2}
+    Tag: common_ecccolapse_chance_red
+    SpriteName: common_red_icons_19
+  - Sprite: {fileID: 21300000, guid: 274f0dd802e266943950b1bd88548446, type: 2}
+    Tag: common_qmorph_progression
+    SpriteName: common_red_icons_20
+  - Sprite: {fileID: 21300000, guid: 1f630260b8b707441978116eb83f1578, type: 2}
+    Tag: common_hand_red
+    SpriteName: common_red_icons_21
+  - Sprite: {fileID: 21300000, guid: 4e3cbaa299209414e85646f4d744df79, type: 2}
+    Tag: common_weight_mod_red
+    SpriteName: common_red_icons_22
+  - Sprite: {fileID: 21300000, guid: 763979d62bebf614993767c522848b42, type: 2}
+    Tag:
+    SpriteName: common_red_icons_23
+  - Sprite: {fileID: 21300000, guid: 4d49e95db6e19b2418a78cea6bc5db80, type: 2}
+    Tag:
+    SpriteName: common_red_icons_24
+  - Sprite: {fileID: 21300000, guid: 82126d57c640a074ba7e25c4a6d43806, type: 2}
+    Tag:
+    SpriteName: common_red_icons_25
+  - Sprite: {fileID: 21300000, guid: 68b6a05385682944084a48bd051eea1b, type: 2}
+    Tag:
+    SpriteName: common_red_icons_26
+  - Sprite: {fileID: 21300000, guid: 31eb661b53bebee4194fdfc5f3176b08, type: 2}
+    Tag:
+    SpriteName: common_red_icons_27
+  - Sprite: {fileID: 21300000, guid: e979f5a03496ca94cb569afec196b6f5, type: 2}
+    Tag: common_implant_sockets
+    SpriteName: common_green_icons_0
+  - Sprite: {fileID: 21300000, guid: aafd7dc9dcbb5a4409497b633fece089, type: 2}
+    Tag: common_barther_resource
+    SpriteName: common_green_icons_1
+  - Sprite: {fileID: 21300000, guid: e87749ab3082d43469472afaeab4e135, type: 2}
+    Tag: common_container
+    SpriteName: common_green_icons_2
+  - Sprite: {fileID: 21300000, guid: 582d9ef604e81e94ab0e96c3ae70bb32, type: 2}
+    Tag: common_craft_resource
+    SpriteName: common_green_icons_3
+  - Sprite: {fileID: 21300000, guid: 7eae3ad3914a04642815a24bc63c7882, type: 2}
+    Tag: common_mission_objective
+    SpriteName: common_green_icons_4
+  - Sprite: {fileID: 21300000, guid: a15b460736ad7bc49b35e706c72c4c9a, type: 2}
+    Tag: common_categories
+    SpriteName: common_green_icons_5
+  - Sprite: {fileID: 21300000, guid: ddb5348c7fe4c104ba27f031c907a1f7, type: 2}
+    Tag: common_heal_wound
+    SpriteName: common_green_icons_6
+  - Sprite: {fileID: 21300000, guid: df5fd730c39524a46b4abb25e20bfa58, type: 2}
+    Tag: common_materials
+    SpriteName: common_green_icons_7
+  - Sprite: {fileID: 21300000, guid: 28b447cbe74380a4a80988f532844941, type: 2}
+    Tag:
+    SpriteName: common_green_icons_8
+  - Sprite: {fileID: 21300000, guid: 9699fe70d62064843b79ea49a4dfff7e, type: 2}
+    Tag: common_no_effects
+    SpriteName: common_green_icons_9
+  - Sprite: {fileID: 21300000, guid: b182a87b3f34bbe4e8a464d72dbd39ca, type: 2}
+    Tag: common_shield_green
+    SpriteName: common_green_icons_10
+  - Sprite: {fileID: 21300000, guid: f98b8f270bd36894c924428958e565d4, type: 2}
+    Tag: common_fire_green
+    SpriteName: common_green_icons_11
+  - Sprite: {fileID: 21300000, guid: 061b8f01e12993c48919992595327a3a, type: 2}
+    Tag: common_action_points_green
+    SpriteName: common_green_icons_12
+  - Sprite: {fileID: 21300000, guid: 8f1229b96761f3b4c893671cf87abf6f, type: 2}
+    Tag: common_condition_green
+    SpriteName: common_green_icons_13
+  - Sprite: {fileID: 21300000, guid: ce196fa787769974f8f2611a5da7ce36, type: 2}
+    Tag: common_accuracy_melee_green
+    SpriteName: common_green_icons_14
+  - Sprite: {fileID: 21300000, guid: 8d69d20b8d75f5f46b3535a108aba5a1, type: 2}
+    Tag: common_accuracy_green
+    SpriteName: common_green_icons_15
+  - Sprite: {fileID: 21300000, guid: 02adbbf114713924cb49088a826e8020, type: 2}
+    Tag: common_health_green
+    SpriteName: common_green_icons_16
+  - Sprite: {fileID: 21300000, guid: c32144064589df345b9c48632270a750, type: 2}
+    Tag: common_falloff_green
+    SpriteName: common_green_icons_17
+  - Sprite: {fileID: 21300000, guid: f09d8099376813b4dbc69a5b20dff3f0, type: 2}
+    Tag: common_location_green
+    SpriteName: common_green_icons_18
+  - Sprite: {fileID: 21300000, guid: 4050c50a7ed62d14990a1607954310e3, type: 2}
+    Tag:
+    SpriteName: common_green_icons_19
+  - Sprite: {fileID: 21300000, guid: 7432743920456414aa3e4aea6fb9dab0, type: 2}
+    Tag:
+    SpriteName: common_green_icons_20
+  - Sprite: {fileID: 21300000, guid: 3e61f40a42d225a4787b76c3091f904f, type: 2}
+    Tag:
+    SpriteName: common_green_icons_21
+  - Sprite: {fileID: 21300000, guid: c4617141e38ac664098b0c2c8fe00b2a, type: 2}
+    Tag:
+    SpriteName: common_green_icons_22
+  - Sprite: {fileID: 21300000, guid: 7396a12711fdbd54eb1a75c9e483d002, type: 2}
+    Tag:
+    SpriteName: common_green_icons_23
+  - Sprite: {fileID: 21300000, guid: 684aec1d2aa2de74da5252327f943015, type: 2}
+    Tag:
+    SpriteName: common_green_icons_24
+  - Sprite: {fileID: 21300000, guid: f71558cbf245da94dbe124d740411056, type: 2}
+    Tag:
+    SpriteName: common_green_icons_25
+  - Sprite: {fileID: 21300000, guid: da8a06b26ce8aea4ca42f3e48e15b952, type: 2}
+    Tag:
+    SpriteName: common_green_icons_26
+  - Sprite: {fileID: 21300000, guid: 09a8524fd637cf94c9e4c25b3a01e5e0, type: 2}
+    Tag: common_hand_yellow
+    SpriteName: common_yellow_icons_0
+  - Sprite: {fileID: 21300000, guid: 24f32fcee2c7c5b45a4c8895efb04b59, type: 2}
+    Tag: trait_repairs_all
+    SpriteName: common_yellow_icons_1
+  - Sprite: {fileID: 21300000, guid: 2cfaad18bb18fea418422026f03dd68d, type: 2}
+    Tag: trait_fix_all_wounds
+    SpriteName: common_yellow_icons_2
+  - Sprite: {fileID: 21300000, guid: 6e88d186ee406084fbdfafd3e62c5f66, type: 2}
+    Tag:
+    SpriteName: common_yellow_icons_3
+  - Sprite: {fileID: 21300000, guid: b548c8bf45b1e75429ecf8d1d12397bd, type: 2}
+    Tag:
+    SpriteName: common_yellow_icons_4
+  - Sprite: {fileID: 21300000, guid: d32bdd64e599ffc4a941560ab56eb4bc, type: 2}
+    Tag: trait_heal_any_wounds
+    SpriteName: common_yellow_icons_5
+  - Sprite: {fileID: 21300000, guid: a107473f791b0bf4f8b8fab190490ecf, type: 2}
+    Tag: trait_canibalizm
+    SpriteName: common_yellow_icons_6
+  - Sprite: {fileID: 21300000, guid: e5766c0dc8bd90d43b5b69c830e663f9, type: 2}
+    Tag:
+    SpriteName: common_yellow_icons_7
+  - Sprite: {fileID: 21300000, guid: 3fccb189d80421943b688c146dadbdf0, type: 2}
+    Tag: trait_inherit_params
+    SpriteName: common_yellow_icons_8
+  - Sprite: {fileID: 21300000, guid: 51f71623b31c70142b270f31a299bc66, type: 2}
+    Tag: trait_inherit_damage
+    SpriteName: common_yellow_icons_9
+  - Sprite: {fileID: 21300000, guid: 3e6273eae604d5b41826b3803de5aa05, type: 2}
+    Tag: common_ear_yellow
+    SpriteName: common_yellow_icons_10
+  - Sprite: {fileID: 21300000, guid: 95719f4c18e692f44b0d017cfdc8b450, type: 2}
+    Tag: common_ally_yellow
+    SpriteName: common_yellow_icons_11
+  - Sprite: {fileID: 21300000, guid: 5dc93189496d085449f5f6098d0c35f9, type: 2}
+    Tag: common_flag_yellow
+    SpriteName: common_yellow_icons_12
+  - Sprite: {fileID: 21300000, guid: 6e314a56ce763c84eba9b4b640587478, type: 2}
+    Tag: common_time_round_yellow
+    SpriteName: common_yellow_icons_13
+  - Sprite: {fileID: 21300000, guid: 1f280320a0f6f044abea5af8b1616999, type: 2}
+    Tag:
+    SpriteName: common_yellow_icons_14
+  - Sprite: {fileID: 21300000, guid: 45ddb5db357da5d43a76e78933e56d97, type: 2}
+    Tag:
+    SpriteName: common_yellow_icons_15
+  - Sprite: {fileID: 21300000, guid: 0cb1876306b82784ca1a137e3c49aba1, type: 2}
+    Tag:
+    SpriteName: common_yellow_icons_16
+  - Sprite: {fileID: 21300000, guid: 095d620a35ea6164eb083c02af5684c6, type: 2}
+    Tag:
+    SpriteName: common_yellow_icons_17
+  - Sprite: {fileID: 21300000, guid: 5b389239776aa0c4bbc9fb686cf406fb, type: 2}
+    Tag: aug_type_arm
+    SpriteName: augments_0
+  - Sprite: {fileID: 21300000, guid: 09d35319ebcfca1458fb8bcec5b8846d, type: 2}
+    Tag: aug_type_hand
+    SpriteName: augments_1
+  - Sprite: {fileID: 21300000, guid: 01bdfbe1dc44b2e4094a0e498a820bca, type: 2}
+    Tag: aug_type_head
+    SpriteName: augments_2
+  - Sprite: {fileID: 21300000, guid: bb22eea11c5d9574d9803e949cfdf6f6, type: 2}
+    Tag: aug_type_chest
+    SpriteName: augments_3
+  - Sprite: {fileID: 21300000, guid: 76b8f93c89d80d642a52a1e7519218a1, type: 2}
+    Tag: aug_type_body
+    SpriteName: augments_4
+  - Sprite: {fileID: 21300000, guid: 42fda70c5b7df5c4a94cc62ca0cd4422, type: 2}
+    Tag: aug_type_stomach
+    SpriteName: augments_5
+  - Sprite: {fileID: 21300000, guid: 94a1001820c18f2448eb59b1e18a68b0, type: 2}
+    Tag: aug_type_leg
+    SpriteName: augments_6
+  - Sprite: {fileID: 21300000, guid: d18057cb5a0d8344284123b5bf763226, type: 2}
+    Tag: aug_type_foot
+    SpriteName: augments_7
+  - Sprite: {fileID: 21300000, guid: 94fafc32588f7c04e93274309633927c, type: 2}
+    Tag: aug_type_knee
+    SpriteName: augments_8
+  - Sprite: {fileID: 21300000, guid: 4711750dd3cc31b4a97fe19db0969139, type: 2}
+    Tag: aug_implant_type
+    SpriteName: augments_9
+  - Sprite: {fileID: 21300000, guid: 092555d80eea9784faf01c5955ab46cb, type: 2}
+    Tag: ammo_bullets
+    SpriteName: ammo_0
+  - Sprite: {fileID: 21300000, guid: 05f32915fdc9dc64eb9c5105adf9b75c, type: 2}
+    Tag: ammo_shells
+    SpriteName: ammo_1
+  - Sprite: {fileID: 21300000, guid: 92b5e3307be97f94f95c786e7a4b4666, type: 2}
+    Tag: ammo_medium
+    SpriteName: ammo_2
+  - Sprite: {fileID: 21300000, guid: 4415356b915d3ef40b09f07c909c3f5e, type: 2}
+    Tag: ammo_heavy
+    SpriteName: ammo_3
+  - Sprite: {fileID: 21300000, guid: 5d7f0b10fa90d7a4489ac384b9a4b0f3, type: 2}
+    Tag: ammo_superheavy
+    SpriteName: ammo_4
+  - Sprite: {fileID: 21300000, guid: 7c60fc7b7b7551840976c92150a3e849, type: 2}
+    Tag: ammo_rocket
+    SpriteName: ammo_5
+  - Sprite: {fileID: 21300000, guid: d72712f96f2482649b23be6a5cad33a9, type: 2}
+    Tag: ammo_bolts
+    SpriteName: ammo_6
+  - Sprite: {fileID: 21300000, guid: 11a84440489bff84db73cc1877a2f904, type: 2}
+    Tag: ammo_sawblade
+    SpriteName: ammo_7
+  - Sprite: {fileID: 21300000, guid: 155db13397dafe8499e5e9927f07c4ff, type: 2}
+    Tag: ammo_gas
+    SpriteName: ammo_8
+  - Sprite: {fileID: 21300000, guid: 9cfe3633d719c024e91436f10ce008ca, type: 2}
+    Tag: ammo_batterycells
+    SpriteName: ammo_9
+  - Sprite: {fileID: 21300000, guid: 488d47d8b0a864f48ac20b16f85d1767, type: 2}
+    Tag: ammo_toxic
+    SpriteName: ammo_10
+  - Sprite: {fileID: 21300000, guid: 658ddf8207d27c147b8158008fabfd97, type: 2}
+    Tag: ammo_quasicells
+    SpriteName: ammo_11
+  - Sprite: {fileID: 21300000, guid: 6c09a150f53e0d94e964ad5d2caa1097, type: 2}
+    Tag: ammo_grenade
+    SpriteName: ammo_12
+  - Sprite: {fileID: 21300000, guid: e3b6e4519a4960c43a69fb588909ebfb, type: 2}
+    Tag:
+    SpriteName: ammo_13
+  - Sprite: {fileID: 21300000, guid: 711ebd1107b90404c8268803d66fe50a, type: 2}
+    Tag:
+    SpriteName: ammo_14
+  - Sprite: {fileID: 21300000, guid: f59f00464c760f44981b6997a32837c4, type: 2}
+    Tag:
+    SpriteName: ammo_15
+  - Sprite: {fileID: 21300000, guid: b16056e6de2cf8b49afeebc64767e7e7, type: 2}
+    Tag:
+    SpriteName: ammo_16
+  - Sprite: {fileID: 21300000, guid: d8cdd8d78426ed84785bb230415ce780, type: 2}
+    Tag:
+    SpriteName: ammo_17
+  - Sprite: {fileID: 21300000, guid: fea1c82866b85ba478ad567af7f06dbb, type: 2}
+    Tag:
+    SpriteName: traits_0
+  - Sprite: {fileID: 21300000, guid: 5988705e3932ce34a9aeeb90871feb0b, type: 2}
+    Tag:
+    SpriteName: traits_1
+  - Sprite: {fileID: 21300000, guid: ed24552676fe85c458c7955f5438ddc2, type: 2}
+    Tag: traits_selfcharging
+    SpriteName: traits_2
+  - Sprite: {fileID: 21300000, guid: b4ce11f95ed757e47963e2bc92899005, type: 2}
+    Tag: traits_single_load
+    SpriteName: traits_3
+  - Sprite: {fileID: 21300000, guid: fb9254a30baba134abd22f0750be0b0b, type: 2}
+    Tag: traits_overheat
+    SpriteName: traits_4
+  - Sprite: {fileID: 21300000, guid: 757399defb69a834cb644a699c57b8e6, type: 2}
+    Tag: traits_overclock
+    SpriteName: traits_5
+  - Sprite: {fileID: 21300000, guid: a0c03135d75f92b468ce28f8535948b1, type: 2}
+    Tag: traits_ramp_up
+    SpriteName: traits_6
+  - Sprite: {fileID: 21300000, guid: ffd7c0f80e8e8d4438299ff4d1bd7bcd, type: 2}
+    Tag:
+    SpriteName: traits_7
+  - Sprite: {fileID: 21300000, guid: a33f072a7977eb04db5798d091652997, type: 2}
+    Tag: traits_bipod
+    SpriteName: traits_8
+  - Sprite: {fileID: 21300000, guid: 2de83b8720fed2d468903082f5d883ca, type: 2}
+    Tag:
+    SpriteName: traits_9
+  - Sprite: {fileID: 21300000, guid: 5e7f52c12aad951499a318953b7f7de2, type: 2}
+    Tag:
+    SpriteName: traits_10
+  - Sprite: {fileID: 21300000, guid: 0c1a3714598939b4fb604836837ad1f0, type: 2}
+    Tag: traits_perfect_throw
+    SpriteName: traits_11
+  - Sprite: {fileID: 21300000, guid: 8a2a7d3f0e55d994cbb322d06303346c, type: 2}
+    Tag: traits_critical_throw
+    SpriteName: traits_12
+  - Sprite: {fileID: 21300000, guid: 87945eed1f43e7a419338e5ca2c536b7, type: 2}
+    Tag: traits_piercing_throw
+    SpriteName: traits_13
+  - Sprite: {fileID: 21300000, guid: 3bc57100bdbf171449f89141f92a9e1d, type: 2}
+    Tag: traits_unthrowable
+    SpriteName: traits_14
+  - Sprite: {fileID: 21300000, guid: 80b931045f537f743bca98364b806d20, type: 2}
+    Tag: traits_mutiliating
+    SpriteName: traits_15
+  - Sprite: {fileID: 21300000, guid: fd111ec3e9a66744485038e07bcdda59, type: 2}
+    Tag: traits_cleave
+    SpriteName: traits_16
+  - Sprite: {fileID: 21300000, guid: 5d0316dfa6af2e04598f3eedfe5b637b, type: 2}
+    Tag: traits_extra_knockback
+    SpriteName: traits_17
+  - Sprite: {fileID: 21300000, guid: 1e96d98f02cc1cf48a08125372f55731, type: 2}
+    Tag: traits_offhand
+    SpriteName: traits_18
+  - Sprite: {fileID: 21300000, guid: 4c55d195039dd0a419324b0ea0135c09, type: 2}
+    Tag: traits_painful_crits
+    SpriteName: traits_19
+  - Sprite: {fileID: 21300000, guid: b54b52f96e11acf43b9c16c2b12b584b, type: 2}
+    Tag: traits_suppressor
+    SpriteName: traits_20
+  - Sprite: {fileID: 21300000, guid: 034185ae2452323499ae2367a77b35e9, type: 2}
+    Tag: traits_wounding_pierce
+    SpriteName: traits_21
+  - Sprite: {fileID: 21300000, guid: 71e5e76f503918f4089f76f48a525184, type: 2}
+    Tag: traits_piercing
+    SpriteName: traits_22
+  - Sprite: {fileID: 21300000, guid: b8d9403a6e60ced4a91cbb0fe593f55e, type: 2}
+    Tag: traits_knockback
+    SpriteName: traits_23
+  - Sprite: {fileID: 21300000, guid: e40b8c75ed1db6a4b8456f95acb88033, type: 2}
+    Tag: traits_fires
+    SpriteName: traits_24
+  - Sprite: {fileID: 21300000, guid: c2dadc22df3dff74ea9b8d19bf09fe0b, type: 2}
+    Tag: traits_toxic
+    SpriteName: traits_25
+  - Sprite: {fileID: 21300000, guid: a87ff51a65f71b842909658d37a3fe13, type: 2}
+    Tag: traits_incendiary
+    SpriteName: traits_26
+  - Sprite: {fileID: 21300000, guid: 2d383aa4aee3f9c439902890cd5a5a3d, type: 2}
+    Tag: traits_painful
+    SpriteName: traits_27
+  - Sprite: {fileID: 21300000, guid: 5fff1ce3ba4a75f4088e467d0f0f54ce, type: 2}
+    Tag: traits_armor_pen
+    SpriteName: traits_28
+  - Sprite: {fileID: 21300000, guid: a074c6b7aa8c0eb458a3bbcc70630de0, type: 2}
+    Tag: traits_knockdown
+    SpriteName: traits_29
+  - Sprite: {fileID: 21300000, guid: af61ca79e3de0ca429a89d724758c893, type: 2}
+    Tag: traits_unwieldy
+    SpriteName: traits_30
+  - Sprite: {fileID: 21300000, guid: 5f68e16a26c99e4418fd8eb4f4957629, type: 2}
+    Tag: traits_heavy_weapon
+    SpriteName: traits_31
+  - Sprite: {fileID: 21300000, guid: 3d6a4b3ee54870441ba16d3e2dfa6808, type: 2}
+    Tag: traits_fragile
+    SpriteName: traits_32
+  - Sprite: {fileID: 21300000, guid: 8d35c278e9917284382e9f423be20d03, type: 2}
+    Tag: traits_pressing
+    SpriteName: traits_33
+  - Sprite: {fileID: 21300000, guid: 79af85b42403d0840ae79601bd656afb, type: 2}
+    Tag: traits_bouncing
+    SpriteName: traits_34
+  - Sprite: {fileID: 21300000, guid: a93472bc8bab5a0479d396cbf0aa744a, type: 2}
+    Tag: traits_optic_sight
+    SpriteName: traits_35
+  - Sprite: {fileID: 21300000, guid: 87c9f9b018b2d97419bac4e53264d3db, type: 2}
+    Tag: traits_ricochet
+    SpriteName: traits_36
+  - Sprite: {fileID: 21300000, guid: 41733698ccd5f3e4e9106d4f7c486bc3, type: 2}
+    Tag:
+    SpriteName: traits_37
+  - Sprite: {fileID: 21300000, guid: 97209a5a2e8fddb43b5c77dea2425122, type: 2}
+    Tag: traits_corrosive
+    SpriteName: traits_38
+  - Sprite: {fileID: 21300000, guid: b349f1777fe0da54a991d06f7c84ba55, type: 2}
+    Tag: traits_backstab
+    SpriteName: traits_39
+  - Sprite: {fileID: 21300000, guid: 78f22cec756468e4488b0c66f718c075, type: 2}
+    Tag: traits_suppressive_fire
+    SpriteName: traits_40
+  - Sprite: {fileID: 21300000, guid: e3291c9e8773644478a2d6d394da4c27, type: 2}
+    Tag: traits_laser_sight
+    SpriteName: traits_41
+  - Sprite: {fileID: 21300000, guid: caedfa0d023ee6a42a8b873dd40fda61, type: 2}
+    Tag: traits_collimator
+    SpriteName: traits_42
+  - Sprite: {fileID: 21300000, guid: 5d1e4ea03e4ccb64ea72bce265c37bda, type: 2}
+    Tag: traits_water
+    SpriteName: traits_43
+  - Sprite: {fileID: 21300000, guid: 6ba28cccd94d3314ab762cf0752fe3ef, type: 2}
+    Tag:
+    SpriteName: traits_44
+  - Sprite: {fileID: 21300000, guid: 0d37efc473589b749ae8cbbe07732963, type: 2}
+    Tag:
+    SpriteName: traits_45
+  - Sprite: {fileID: 21300000, guid: f73230ed6c33b0141872ffdfd49bb6b2, type: 2}
+    Tag:
+    SpriteName: traits_46
+  - Sprite: {fileID: 21300000, guid: 7244d8b4f606fab418671917220d831e, type: 2}
+    Tag:
+    SpriteName: traits_47
+  Items:
+  - Type: 1
+    Icon: {fileID: 21300000, guid: 30969c8416117ce47aa4c35a1991da0b, type: 2}
+    Tag:
+  - Type: 2
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 3
+    Icon: {fileID: 21300000, guid: da9eb8293815fc24eb207c420b24aeec, type: 2}
+    Tag:
+  - Type: 4
+    Icon: {fileID: 21300000, guid: e524d1f48192de14abf002f83a18df04, type: 2}
+    Tag:
+  - Type: 5
+    Icon: {fileID: 21300000, guid: 6dd9399511c67614caa9d263ec063249, type: 2}
+    Tag:
+  - Type: 6
+    Icon: {fileID: 21300000, guid: c60af758931dbcd47bcafd6a1a4f7edf, type: 2}
+    Tag:
+  - Type: 7
+    Icon: {fileID: 21300000, guid: fb35b2245a75a4b40a03292366d694bc, type: 2}
+    Tag:
+  - Type: 8
+    Icon: {fileID: 21300000, guid: a5dc9b6af357e7c4cbea188270a3a1f1, type: 2}
+    Tag:
+  - Type: 9
+    Icon: {fileID: 21300000, guid: e944d3b7ca6e2144496ca30bf8387bd0, type: 2}
+    Tag:
+  - Type: 11
+    Icon: {fileID: 21300000, guid: 9acb9e3a2f1ad90478457f28f752c921, type: 2}
+    Tag:
+  - Type: 12
+    Icon: {fileID: 21300000, guid: a3b6671da9dcf9344bdc740626eb7ef5, type: 2}
+    Tag:
+  - Type: 13
+    Icon: {fileID: 21300000, guid: 034229c0e1412f243850f16eeebc7413, type: 2}
+    Tag:
+  - Type: 14
+    Icon: {fileID: 21300000, guid: f2799653962cd2d4fadee5d07d5b2cce, type: 2}
+    Tag:
+  - Type: 15
+    Icon: {fileID: 21300000, guid: f2799653962cd2d4fadee5d07d5b2cce, type: 2}
+    Tag:
+  - Type: 16
+    Icon: {fileID: 21300000, guid: c1e10f9927b8f02439c835ed531f0b3c, type: 2}
+    Tag:
+  - Type: 17
+    Icon: {fileID: 21300000, guid: 7df643fe5536d4f4b976baf994b7a6b1, type: 2}
+    Tag:
+  - Type: 18
+    Icon: {fileID: 21300000, guid: e944d3b7ca6e2144496ca30bf8387bd0, type: 2}
+    Tag:
+  - Type: 19
+    Icon: {fileID: 21300000, guid: 505cfdd29152d1f428e6fdb13a8f09f0, type: 2}
+    Tag:
+  - Type: 21
+    Icon: {fileID: 21300000, guid: 8d1e6767c1e9b7e40a243110ff300dd8, type: 2}
+    Tag:
+  - Type: 22
+    Icon: {fileID: 21300000, guid: f3f74da0de095964b8fae3b0ce6abd16, type: 2}
+    Tag:
+  - Type: 23
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 24
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 25
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 26
+    Icon: {fileID: 21300000, guid: c60af758931dbcd47bcafd6a1a4f7edf, type: 2}
+    Tag:
+  - Type: 27
+    Icon: {fileID: 21300000, guid: 67b33171e95532e42a64381e63a5f1e0, type: 2}
+    Tag:
+  - Type: 28
+    Icon: {fileID: 21300000, guid: a5dc9b6af357e7c4cbea188270a3a1f1, type: 2}
+    Tag:
+  - Type: 29
+    Icon: {fileID: 21300000, guid: 76f3bdae16188a0468c9dcb50e3ea531, type: 2}
+    Tag:
+  - Type: 30
+    Icon: {fileID: 21300000, guid: 552860b97bb5d664ebb051afb6855fd1, type: 2}
+    Tag:
+  - Type: 32
+    Icon: {fileID: 21300000, guid: 9033253b279d9f545b873e33d2e33516, type: 2}
+    Tag:
+  - Type: 33
+    Icon: {fileID: 21300000, guid: 3a5aa8bfa152fdc4d997e5d0d1f618d8, type: 2}
+    Tag:
+  - Type: 34
+    Icon: {fileID: 21300000, guid: e524d1f48192de14abf002f83a18df04, type: 2}
+    Tag:
+  - Type: 35
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 36
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 37
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 38
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 39
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 40
+    Icon: {fileID: 21300000, guid: 3a5aa8bfa152fdc4d997e5d0d1f618d8, type: 2}
+    Tag:
+  - Type: 41
+    Icon: {fileID: 21300000, guid: 219803b81a0c8984b9bbf539bf87c9ff, type: 2}
+    Tag:
+  - Type: 43
+    Icon: {fileID: 21300000, guid: 33974f0f046894d42a8b7243cb052005, type: 2}
+    Tag:
+  - Type: 45
+    Icon: {fileID: 21300000, guid: 30969c8416117ce47aa4c35a1991da0b, type: 2}
+    Tag:
+  - Type: 46
+    Icon: {fileID: 21300000, guid: ab247a56dc2071f44abae10b364efa63, type: 2}
+    Tag:
+  - Type: 47
+    Icon: {fileID: 21300000, guid: 53945fd043a1c01409b2cb57d8fc6312, type: 2}
+    Tag:
+  - Type: 48
+    Icon: {fileID: 21300000, guid: d83c8b6de4d19824aadf8283423c126d, type: 2}
+    Tag:
+  - Type: 49
+    Icon: {fileID: 21300000, guid: 67b33171e95532e42a64381e63a5f1e0, type: 2}
+    Tag:
+  - Type: 50
+    Icon: {fileID: 21300000, guid: e944d3b7ca6e2144496ca30bf8387bd0, type: 2}
+    Tag:
+  - Type: 51
+    Icon: {fileID: 21300000, guid: e944d3b7ca6e2144496ca30bf8387bd0, type: 2}
+    Tag:
+  - Type: 52
+    Icon: {fileID: 21300000, guid: f3f74da0de095964b8fae3b0ce6abd16, type: 2}
+    Tag:
+  - Type: 53
+    Icon: {fileID: 21300000, guid: 25db175c22afa294fbab6f8a59be228f, type: 2}
+    Tag:
+  - Type: 54
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 55
+    Icon: {fileID: 21300000, guid: 8d1e6767c1e9b7e40a243110ff300dd8, type: 2}
+    Tag:
+  - Type: 56
+    Icon: {fileID: 21300000, guid: 8933922301af7184480036885270c58e, type: 2}
+    Tag:
+  - Type: 57
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 58
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 59
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 60
+    Icon: {fileID: 21300000, guid: 458f1cd692ab69648aa92c373ee1e0a2, type: 2}
+    Tag:
+  - Type: 61
+    Icon: {fileID: 21300000, guid: 75dea0f2c09644c4e9e4019936aa0b76, type: 2}
+    Tag:
+  - Type: 62
+    Icon: {fileID: 21300000, guid: 3a9500b617fccbf4c839c2a8ee35d5ff, type: 2}
+    Tag:
+  - Type: 63
+    Icon: {fileID: 21300000, guid: 377d12f17d39a874ba277b79756efe6d, type: 2}
+    Tag:
+  - Type: 64
+    Icon: {fileID: 21300000, guid: 6dd9399511c67614caa9d263ec063249, type: 2}
+    Tag:
+  - Type: 65
+    Icon: {fileID: 21300000, guid: af6f6b054cc6318479399c956cf80ff2, type: 2}
+    Tag:
+  - Type: 66
+    Icon: {fileID: 21300000, guid: da9eb8293815fc24eb207c420b24aeec, type: 2}
+    Tag:
+  - Type: 67
+    Icon: {fileID: 21300000, guid: a039d6f0e07cb104180bf98f4b919a7b, type: 2}
+    Tag:
+  - Type: 68
+    Icon: {fileID: 21300000, guid: a5dc9b6af357e7c4cbea188270a3a1f1, type: 2}
+    Tag:
+  - Type: 69
+    Icon: {fileID: 21300000, guid: 9acb9e3a2f1ad90478457f28f752c921, type: 2}
+    Tag:
+  - Type: 70
+    Icon: {fileID: 21300000, guid: d1843a2d34432144ebbeb13edcca86a2, type: 2}
+    Tag:
+  - Type: 71
+    Icon: {fileID: 21300000, guid: 034229c0e1412f243850f16eeebc7413, type: 2}
+    Tag:
+  - Type: 72
+    Icon: {fileID: 21300000, guid: 67b33171e95532e42a64381e63a5f1e0, type: 2}
+    Tag:
+  - Type: 73
+    Icon: {fileID: 21300000, guid: da9eb8293815fc24eb207c420b24aeec, type: 2}
+    Tag:
+  - Type: 74
+    Icon: {fileID: 21300000, guid: e944d3b7ca6e2144496ca30bf8387bd0, type: 2}
+    Tag:
+  - Type: 75
+    Icon: {fileID: 21300000, guid: 2d809fb66d7a01845865539eb860f815, type: 2}
+    Tag:
+  - Type: 76
+    Icon: {fileID: 21300000, guid: 67b33171e95532e42a64381e63a5f1e0, type: 2}
+    Tag:
+  - Type: 77
+    Icon: {fileID: 21300000, guid: 30ae5da9dfef6aa4a8d243ca089d46c0, type: 2}
+    Tag:
+  - Type: 78
+    Icon: {fileID: 21300000, guid: e524d1f48192de14abf002f83a18df04, type: 2}
+    Tag:
+  - Type: 79
+    Icon: {fileID: 21300000, guid: da9eb8293815fc24eb207c420b24aeec, type: 2}
+    Tag:
+  - Type: 80
+    Icon: {fileID: 21300000, guid: 75cfac0200ed66f4a8b01c8b7438d01c, type: 2}
+    Tag:
+  - Type: 81
+    Icon: {fileID: 21300000, guid: f18634ab37c3a1341a6513d84f4b287d, type: 2}
+    Tag:
+  - Type: 82
+    Icon: {fileID: 21300000, guid: f18634ab37c3a1341a6513d84f4b287d, type: 2}
+    Tag:
+  - Type: 83
+    Icon: {fileID: 21300000, guid: ed5db96bf068d2d458498d1e8c15d22a, type: 2}
+    Tag:
+  - Type: 84
+    Icon: {fileID: 21300000, guid: ed5db96bf068d2d458498d1e8c15d22a, type: 2}
+    Tag:
+  - Type: 85
+    Icon: {fileID: 21300000, guid: 25db175c22afa294fbab6f8a59be228f, type: 2}
+    Tag:
+  - Type: 86
+    Icon: {fileID: 21300000, guid: 25db175c22afa294fbab6f8a59be228f, type: 2}
+    Tag:
+  - Type: 87
+    Icon: {fileID: 21300000, guid: dde1999b6c4142b419524cbb9e38e93f, type: 2}
+    Tag:
+  - Type: 88
+    Icon: {fileID: 21300000, guid: dde1999b6c4142b419524cbb9e38e93f, type: 2}
+    Tag:
+  - Type: 89
+    Icon: {fileID: 21300000, guid: 034229c0e1412f243850f16eeebc7413, type: 2}
+    Tag:
+  - Type: 90
+    Icon: {fileID: 21300000, guid: e944d3b7ca6e2144496ca30bf8387bd0, type: 2}
+    Tag:
+  - Type: 91
+    Icon: {fileID: 21300000, guid: 5be8805e2940f2b4e99a5af03c91ca82, type: 2}
+    Tag:
+  - Type: 92
+    Icon: {fileID: 21300000, guid: fb950c11189cb5c4495ee69188ed36cd, type: 2}
+    Tag:
+  - Type: 93
+    Icon: {fileID: 21300000, guid: 67b33171e95532e42a64381e63a5f1e0, type: 2}
+    Tag:
+  - Type: 94
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 95
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 96
+    Icon: {fileID: 21300000, guid: 8d1e6767c1e9b7e40a243110ff300dd8, type: 2}
+    Tag:
+  - Type: 101
+    Icon: {fileID: 21300000, guid: 853beaa28b3e494468e78e5fb630c0c9, type: 2}
+    Tag:
+  - Type: 102
+    Icon: {fileID: 21300000, guid: 8e4933d8257c04145b4b887468f8856f, type: 2}
+    Tag:
+  - Type: 103
+    Icon: {fileID: 21300000, guid: ab247a56dc2071f44abae10b364efa63, type: 2}
+    Tag:
+  - Type: 104
+    Icon: {fileID: 21300000, guid: 30969c8416117ce47aa4c35a1991da0b, type: 2}
+    Tag:
+  - Type: 105
+    Icon: {fileID: 21300000, guid: 505cfdd29152d1f428e6fdb13a8f09f0, type: 2}
+    Tag:
+  - Type: 106
+    Icon: {fileID: 21300000, guid: e101ebea5cc24dd4dae168b6a0f8d5e4, type: 2}
+    Tag:
+  - Type: 107
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 108
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 109
+    Icon: {fileID: 21300000, guid: 75cfac0200ed66f4a8b01c8b7438d01c, type: 2}
+    Tag:
+  - Type: 110
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 111
+    Icon: {fileID: 21300000, guid: f18634ab37c3a1341a6513d84f4b287d, type: 2}
+    Tag:
+  - Type: 112
+    Icon: {fileID: 21300000, guid: 08dff0977eb4e304f8f662d28ff340d9, type: 2}
+    Tag:
+  - Type: 113
+    Icon: {fileID: 21300000, guid: 9033253b279d9f545b873e33d2e33516, type: 2}
+    Tag:
+  - Type: 114
+    Icon: {fileID: 21300000, guid: 693d6054986f0224a99aa90d788714c5, type: 2}
+    Tag:
+  - Type: 115
+    Icon: {fileID: 21300000, guid: 25db175c22afa294fbab6f8a59be228f, type: 2}
+    Tag:
+  - Type: 116
+    Icon: {fileID: 21300000, guid: 9033253b279d9f545b873e33d2e33516, type: 2}
+    Tag:
+  - Type: 117
+    Icon: {fileID: 21300000, guid: d8a0ccb680792524c8e915ba850aa39e, type: 2}
+    Tag:
+  - Type: 118
+    Icon: {fileID: 21300000, guid: 1c842e0b3384f074582366bd3e875f6f, type: 2}
+    Tag:
+  - Type: 119
+    Icon: {fileID: 21300000, guid: d32670bc1a58bb94c8afbbc294452f22, type: 2}
+    Tag:
+  - Type: 120
+    Icon: {fileID: 21300000, guid: 26e4ddd4ed3b7c84db6295ade9aa963c, type: 2}
+    Tag:
+  - Type: 121
+    Icon: {fileID: 21300000, guid: a154d2a7b69dcb0428193b1188e37f0a, type: 2}
+    Tag:
+  - Type: 122
+    Icon: {fileID: 21300000, guid: cf8c45fbfbe5da849aa5ad293f02cbf7, type: 2}
+    Tag:
+  - Type: 123
+    Icon: {fileID: 21300000, guid: 38aa2b14b0ed9dd47b6e392cadf1a4ae, type: 2}
+    Tag:
+  - Type: 124
+    Icon: {fileID: 21300000, guid: 38aa2b14b0ed9dd47b6e392cadf1a4ae, type: 2}
+    Tag:
+  - Type: 125
+    Icon: {fileID: 21300000, guid: d3de7c075a7b2f149ba0facddbf9650d, type: 2}
+    Tag:
+  - Type: 126
+    Icon: {fileID: 21300000, guid: b5a5ad8ab77cec5408011fef4c123f39, type: 2}
+    Tag:
+  - Type: 127
+    Icon: {fileID: 21300000, guid: 561cf7aa3495d6e43b273dfbcb60e2a2, type: 2}
+    Tag:
+  - Type: 128
+    Icon: {fileID: 21300000, guid: 561cf7aa3495d6e43b273dfbcb60e2a2, type: 2}
+    Tag:
+  - Type: 129
+    Icon: {fileID: 21300000, guid: 561cf7aa3495d6e43b273dfbcb60e2a2, type: 2}
+    Tag:
+  - Type: 130
+    Icon: {fileID: 21300000, guid: 32fdbe4806ecd9b4d9dc1a40c5a0bf98, type: 2}
+    Tag:
+  - Type: 131
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 132
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 135
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 136
+    Icon: {fileID: 21300000, guid: f3f74da0de095964b8fae3b0ce6abd16, type: 2}
+    Tag:
+  - Type: 138
+    Icon: {fileID: 21300000, guid: f3f74da0de095964b8fae3b0ce6abd16, type: 2}
+    Tag:
+  - Type: 139
+    Icon: {fileID: 21300000, guid: 92606c6dc7705ff42b1f8e96144a8198, type: 2}
+    Tag:
+  - Type: 141
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 142
+    Icon: {fileID: 21300000, guid: 9acb9e3a2f1ad90478457f28f752c921, type: 2}
+    Tag:
+  - Type: 143
+    Icon: {fileID: 21300000, guid: 561cf7aa3495d6e43b273dfbcb60e2a2, type: 2}
+    Tag:
+  - Type: 144
+    Icon: {fileID: 21300000, guid: d3de7c075a7b2f149ba0facddbf9650d, type: 2}
+    Tag:
+  - Type: 145
+    Icon: {fileID: 21300000, guid: d597371c8576e1d47acdd60a86a681a5, type: 2}
+    Tag:
+  - Type: 146
+    Icon: {fileID: 21300000, guid: 3a5aa8bfa152fdc4d997e5d0d1f618d8, type: 2}
+    Tag:
+  - Type: 147
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 148
+    Icon: {fileID: 21300000, guid: 47320be6f75f2fb49a66f9392fefedc4, type: 2}
+    Tag:
+  - Type: 149
+    Icon: {fileID: 21300000, guid: d8a0ccb680792524c8e915ba850aa39e, type: 2}
+    Tag:
+  - Type: 150
+    Icon: {fileID: 21300000, guid: 78126d4aa2a070b42962524d6a47a8a3, type: 2}
+    Tag:
+  - Type: 151
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 152
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 153
+    Icon: {fileID: 21300000, guid: 363b91e17b45c504f900e01a8d3d3d60, type: 2}
+    Tag:
+  - Type: 155
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 156
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 157
+    Icon: {fileID: 21300000, guid: aaed973da009d544db98948458c20fee, type: 2}
+    Tag:
+  - Type: 158
+    Icon: {fileID: 21300000, guid: d740b3c061b25164a97d307220829943, type: 2}
+    Tag:
+  - Type: 159
+    Icon: {fileID: 21300000, guid: aaed973da009d544db98948458c20fee, type: 2}
+    Tag:
+  - Type: 160
+    Icon: {fileID: 21300000, guid: 58c8fc641e9021c48a7c6ca2e5d08915, type: 2}
+    Tag:
+  - Type: 161
+    Icon: {fileID: 21300000, guid: 106b797581ee6be4284c13a7691edd8f, type: 2}
+    Tag:
+  - Type: 162
+    Icon: {fileID: 21300000, guid: 8933922301af7184480036885270c58e, type: 2}
+    Tag:
+  - Type: 163
+    Icon: {fileID: 21300000, guid: 371f9ea59a5218a4bae328da253b2c96, type: 2}
+    Tag:
+  - Type: 164
+    Icon: {fileID: 21300000, guid: 8933922301af7184480036885270c58e, type: 2}
+    Tag:
+  - Type: 165
+    Icon: {fileID: 21300000, guid: f18634ab37c3a1341a6513d84f4b287d, type: 2}
+    Tag:
+  - Type: 166
+    Icon: {fileID: 21300000, guid: 397d161cdefdd0c4c8871f3ec4ec7633, type: 2}
+    Tag:
+  - Type: 167
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 168
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 169
+    Icon: {fileID: 21300000, guid: 67b33171e95532e42a64381e63a5f1e0, type: 2}
+    Tag:
+  - Type: 170
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 171
+    Icon: {fileID: 21300000, guid: 9033253b279d9f545b873e33d2e33516, type: 2}
+    Tag:
+  - Type: 172
+    Icon: {fileID: 21300000, guid: 561cf7aa3495d6e43b273dfbcb60e2a2, type: 2}
+    Tag:
+  - Type: 173
+    Icon: {fileID: 21300000, guid: 3a5aa8bfa152fdc4d997e5d0d1f618d8, type: 2}
+    Tag:
+  - Type: 174
+    Icon: {fileID: 21300000, guid: 9033253b279d9f545b873e33d2e33516, type: 2}
+    Tag:
+  - Type: 175
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 176
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 177
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 178
+    Icon: {fileID: 21300000, guid: 561cf7aa3495d6e43b273dfbcb60e2a2, type: 2}
+    Tag:
+  - Type: 179
+    Icon: {fileID: 21300000, guid: 034229c0e1412f243850f16eeebc7413, type: 2}
+    Tag:
+  - Type: 180
+    Icon: {fileID: 21300000, guid: a3b6671da9dcf9344bdc740626eb7ef5, type: 2}
+    Tag:
+  - Type: 181
+    Icon: {fileID: 21300000, guid: 75cfac0200ed66f4a8b01c8b7438d01c, type: 2}
+    Tag:
+  - Type: 182
+    Icon: {fileID: 21300000, guid: f3f74da0de095964b8fae3b0ce6abd16, type: 2}
+    Tag:
+  - Type: 183
+    Icon: {fileID: 21300000, guid: 6dd9399511c67614caa9d263ec063249, type: 2}
+    Tag:
+  - Type: 184
+    Icon: {fileID: 21300000, guid: a715c5d260b646c48a267003291a0e06, type: 2}
+    Tag:
+  - Type: 185
+    Icon: {fileID: 21300000, guid: ed1b2358649311646ae2dbfdffe74a7d, type: 2}
+    Tag:
+  - Type: 186
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 187
+    Icon: {fileID: 21300000, guid: 458f1cd692ab69648aa92c373ee1e0a2, type: 2}
+    Tag:
+  - Type: 188
+    Icon: {fileID: 21300000, guid: 458f1cd692ab69648aa92c373ee1e0a2, type: 2}
+    Tag:
+  - Type: 189
+    Icon: {fileID: 21300000, guid: e944d3b7ca6e2144496ca30bf8387bd0, type: 2}
+    Tag:
+  - Type: 190
+    Icon: {fileID: 21300000, guid: 8933922301af7184480036885270c58e, type: 2}
+    Tag:
+  - Type: 191
+    Icon: {fileID: 21300000, guid: f3f74da0de095964b8fae3b0ce6abd16, type: 2}
+    Tag:
+  - Type: 192
+    Icon: {fileID: 21300000, guid: 38d49c95c70a0e04cbca481197454184, type: 2}
+    Tag:
+  - Type: 193
+    Icon: {fileID: 21300000, guid: 4480caf6db2974049a87c262cf4c0e94, type: 2}
+    Tag:
+  - Type: 194
+    Icon: {fileID: 21300000, guid: d3de7c075a7b2f149ba0facddbf9650d, type: 2}
+    Tag:
+  - Type: 195
+    Icon: {fileID: 21300000, guid: d32670bc1a58bb94c8afbbc294452f22, type: 2}
+    Tag:
+  - Type: 196
+    Icon: {fileID: 21300000, guid: cf8c45fbfbe5da849aa5ad293f02cbf7, type: 2}
+    Tag:
+  - Type: 197
+    Icon: {fileID: 21300000, guid: e944d3b7ca6e2144496ca30bf8387bd0, type: 2}
+    Tag:
+  - Type: 198
+    Icon: {fileID: 21300000, guid: fb35b2245a75a4b40a03292366d694bc, type: 2}
+    Tag:
+  - Type: 199
+    Icon: {fileID: 21300000, guid: d51a202ea9652494a8daddb1c383fea3, type: 2}
+    Tag:
+  - Type: 200
+    Icon: {fileID: 21300000, guid: 356f0abdb15c4954b8ab6c387309d163, type: 2}
+    Tag:
+  - Type: 201
+    Icon: {fileID: 21300000, guid: 4a918abe0313f314889d10d2e8ba66e2, type: 2}
+    Tag:
+  - Type: 202
+    Icon: {fileID: 21300000, guid: 5be8805e2940f2b4e99a5af03c91ca82, type: 2}
+    Tag:
+  - Type: 203
+    Icon: {fileID: 21300000, guid: 1c842e0b3384f074582366bd3e875f6f, type: 2}
+    Tag:
+  - Type: 204
+    Icon: {fileID: 21300000, guid: 26e4ddd4ed3b7c84db6295ade9aa963c, type: 2}
+    Tag:
+  - Type: 205
+    Icon: {fileID: 21300000, guid: 458f1cd692ab69648aa92c373ee1e0a2, type: 2}
+    Tag:
+  - Type: 206
+    Icon: {fileID: 21300000, guid: 8933922301af7184480036885270c58e, type: 2}
+    Tag:
+  - Type: 207
+    Icon: {fileID: 21300000, guid: 34d67ddd40711e9449ac7f246ffae175, type: 2}
+    Tag:
+  - Type: 208
+    Icon: {fileID: 21300000, guid: b5a5ad8ab77cec5408011fef4c123f39, type: 2}
+    Tag:
+  - Type: 209
+    Icon: {fileID: 21300000, guid: 26e4ddd4ed3b7c84db6295ade9aa963c, type: 2}
+    Tag:
+  - Type: 210
+    Icon: {fileID: 21300000, guid: 1e67d680d2addc2429b7b017158a198c, type: 2}
+    Tag:
+  - Type: 211
+    Icon: {fileID: 21300000, guid: 1e67d680d2addc2429b7b017158a198c, type: 2}
+    Tag:
+  - Type: 212
+    Icon: {fileID: 21300000, guid: 638e3febdefa17d4e8bd093e03688637, type: 2}
+    Tag:
+  - Type: 214
+    Icon: {fileID: 21300000, guid: ac2e5521ff2cc1b428302cd50e0d343a, type: 2}
+    Tag:
+  - Type: 215
+    Icon: {fileID: 21300000, guid: f3f74da0de095964b8fae3b0ce6abd16, type: 2}
+    Tag:
+  - Type: 216
+    Icon: {fileID: 21300000, guid: 2a1d01cc59ac6b74abfab84471ee8447, type: 2}
+    Tag:
+  - Type: 217
+    Icon: {fileID: 21300000, guid: 2a1d01cc59ac6b74abfab84471ee8447, type: 2}
+    Tag:
+  - Type: 218
+    Icon: {fileID: 21300000, guid: aaed973da009d544db98948458c20fee, type: 2}
+    Tag:
+  - Type: 219
+    Icon: {fileID: 21300000, guid: 2a1d01cc59ac6b74abfab84471ee8447, type: 2}
+    Tag:
+  - Type: 220
+    Icon: {fileID: 21300000, guid: 614566c2b4661814c95bb6414b91eee4, type: 2}
+    Tag:
+  - Type: 221
+    Icon: {fileID: 21300000, guid: 614566c2b4661814c95bb6414b91eee4, type: 2}
+    Tag:
+  - Type: 222
+    Icon: {fileID: 21300000, guid: 614566c2b4661814c95bb6414b91eee4, type: 2}
+    Tag:
+  - Type: 223
+    Icon: {fileID: 21300000, guid: 3a5aa8bfa152fdc4d997e5d0d1f618d8, type: 2}
+    Tag:
+  - Type: 224
+    Icon: {fileID: 21300000, guid: be687b825c2645d4e98cfee6d19964d5, type: 2}
+    Tag:
+  - Type: 225
+    Icon: {fileID: 21300000, guid: 614566c2b4661814c95bb6414b91eee4, type: 2}
+    Tag:
+  - Type: 226
+    Icon: {fileID: 21300000, guid: 3def4e11fc2b13b47a4c67ef58054126, type: 2}
+    Tag:
+  - Type: 227
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 228
+    Icon: {fileID: 21300000, guid: 2272f9918d140174183a31a19d19e7ae, type: 2}
+    Tag:
+  - Type: 229
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 230
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 231
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 232
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 233
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 234
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 235
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 236
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 237
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 238
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 239
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 240
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 241
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 242
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 243
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 244
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 245
+    Icon: {fileID: 0}
+    Tag:
+  - Type: 246
+    Icon: {fileID: 0}
+    Tag:

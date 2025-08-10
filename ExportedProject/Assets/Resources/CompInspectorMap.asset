@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef4e251205c677c7be0e2a602acf2aad, type: 3}
+  m_Name: CompInspectorMap
+  m_EditorClassIdentifier:
+  map:
+  - Prefab: {fileID: 114376207025149908, guid: cf134d337e855a44b88522de1a742fd1, type: 2}
+    Type: LightMapComp
+  - Prefab: {fileID: 114103175100200838, guid: 3e66105848b7aff4eab5a2cc5b45ad6d, type: 2}
+    Type: TriggerCell
